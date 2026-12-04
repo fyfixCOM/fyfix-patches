@@ -1682,6 +1682,108 @@
       "options": []
     },
     {
+      "name": "TuneIn Disable Ads",
+      "description": "Stops every bundled ad SDK from initializing, so banner, interstitial, rewarded, audio and app-open ads stay dormant. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "tunein.player",
+          "name": "TuneIn Radio",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0B3C5D",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "43.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "TuneIn Disable Analytics & Crash Reporting",
+      "description": "Stops Comscore, Firebase Analytics and Amazon APS metrics from collecting and uploading usage events, and blocks Bugsnag crash and breadcrumb delivery, so telemetry stays on the device.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "tunein.player",
+          "name": "TuneIn Radio",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0B3C5D",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "43.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "TuneIn Reduce Tracking (manifest opt-outs)",
+      "description": "Adds Firebase analytics collection opt-outs and disables the tracking receivers and ad/analytics SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "tunein.player",
+          "name": "TuneIn Radio",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0B3C5D",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "43.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock Premium",
       "description": "Unlocks all premium missions — Lights On, Step & Walk Off, Push-Up, Squats, Jumping Jack, and Wake Up check.",
       "default": true,
