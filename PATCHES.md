@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.11.0** (`main`) · **89 patches** across **34 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.12.0** (`main`) · **90 patches** across **35 apps** · back to [README](README.md)
 
 ---
 
@@ -73,6 +73,16 @@
 | Patch | Details |
 |---|---|
 | **Eyecon Premium** | Unlocks premium features. |
+
+---
+
+## Fast STL Viewer (com.performance.meshview)
+
+**Supported versions:** `2.95` `2.94`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks slice view, colors, lighting, normals, measurements, printability analysis and transform, and removes ads. |
 
 ---
 

@@ -1,3 +1,9 @@
+## [1.12.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.11.0...v1.12.0) (2026-12-04)
+
+### ✨ New Features
+
+* **faststlviewer:** add Fast STL Viewer Unlock premium (2.95, 2.94) ([6618639](https://github.com/fyfixCOM/fyfix-patches/commit/6618639abbadb3ade7277388fc19b56917d0c0ea))
+
 ## [1.11.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.10.0...v1.11.0) (2026-12-04)
 
 ### ✨ New Features
