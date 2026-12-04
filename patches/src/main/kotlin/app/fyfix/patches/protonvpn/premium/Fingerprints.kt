@@ -68,6 +68,15 @@ object GetHasSubscriptionFingerprint : Fingerprint(
     parameters = listOf(),
 )
 
+// VpnUser.getSubscribed() — 5.19.78.1+, replaces getHasSubscription(), returns int (0 = not subscribed)
+object GetSubscribedFingerprint : Fingerprint(
+    definingClass = "Lcom/protonvpn/android/auth/data/VpnUser;",
+    name = "getSubscribed",
+    returnType = "I",
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
+    parameters = listOf(),
+)
+
 // VpnUser.getUserTierName() — returns plan name string, defaults to "free"
 object GetUserTierNameFingerprint : Fingerprint(
     definingClass = "Lcom/protonvpn/android/auth/data/VpnUser;",

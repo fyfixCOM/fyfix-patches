@@ -21,7 +21,9 @@ val protonVpnPremiumPatch = bytecodePatch(
         IsFreeUserFingerprint.method.addInstructions(0, "const/4 v0, 0x0\nreturn v0")
         IsUserPlusOrAboveFingerprint.method.addInstructions(0, "const/4 v0, 0x1\nreturn v0")
         HasAccessToServerFingerprint.method.addInstructions(0, "const/4 p0, 0x1\nreturn p0")
-        GetHasSubscriptionFingerprint.method.addInstructions(0, "const/4 v0, 0x1\nreturn v0")
+        // getHasSubscription() was renamed to getSubscribed() in 5.19.78.1 — support both.
+        (GetSubscribedFingerprint.methodOrNull ?: GetHasSubscriptionFingerprint.methodOrNull)
+            ?.addInstructions(0, "const/4 v0, 0x1\nreturn v0")
         IsFeatureFlagEnabledFingerprint.method.addInstructions(0, "const/4 p1, 0x1\nreturn p1")
         ServerGroupGetAvailableFingerprint.method.addInstructions(0, "const/4 v0, 0x1\nreturn v0")
         GetUserTierNameFingerprint.method.addInstructions(0, "const-string v0, \"vpn2022\"\nreturn-object v0")
