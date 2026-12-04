@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **71 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **71 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -133,7 +133,7 @@
 
 ## MovieBox (com.community.oneroom)
 
-**Supported versions:** `4.0.04.1127.03`, `4.0.03.1020.03`
+**Supported versions:** `4.0.04.1127.03` `4.0.03.1020.03`
 
 | Patch | Details |
 |---|---|
