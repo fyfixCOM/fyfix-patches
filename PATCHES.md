@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.14.0** (`main`) · **96 patches** across **38 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.15.0** (`main`) · **98 patches** across **39 apps** · back to [README](README.md)
 
 ---
 
@@ -141,6 +141,16 @@
 | **Force HDR10** | Forces HDR10 and HDR10+ playback on compatible devices by bypassing blacklist and capability checks. |
 | **Premium unlock** | Unlocks premium UI features, removes subscription nudges, and enables downloads. |
 | **Remove ads** | Removes pre-roll, mid-roll, and live match video ads. |
+
+---
+
+## KWGT (org.kustom.widget)
+
+**Supported versions:** `3.82b621115`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks Pro features, including imported and third-party presets, and removes ads. |
 
 ---
 
@@ -439,5 +449,6 @@
 | Patch | Details |
 |---|---|
 | **Archive image thumbnails** | Enables the option to show image thumbnails inside archives. |
+| **Unlock themes** | Enables six color themes in settings. |
 
 ---

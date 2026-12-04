@@ -1,3 +1,9 @@
+## [1.15.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.14.0...v1.15.0) (2026-12-04)
+
+### ✨ New Features
+
+* add KWGT (3.82b621115) Unlock Pro and ZArchiver Unlock themes (1.0.10) ([e63927d](https://github.com/fyfixCOM/fyfix-patches/commit/e63927dc95fd46b4b0c608ad67049d5799320f1d))
+
 ## [1.14.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.13.0...v1.14.0) (2026-12-04)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "patches": [
     {
       "name": "Anti-delete messages",
@@ -2842,6 +2842,38 @@
     },
     {
       "name": "Unlock Pro",
+      "description": "Unlocks Pro features, including imported and third-party presets, and removes ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "org.kustom.widget",
+          "name": "KWGT",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#5087BC",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.82b621115",
+              "versionCodes": {
+                "ARM64_V8A": 382621115,
+                "ARMEABI_V7A": 382621115,
+                "X86_64": 382621115,
+                "X86": 382621115
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Pro",
       "description": "Unlocks SD Maid SE Pro features — full history, scheduled operations, extra options, custom rules.",
       "default": true,
       "category": null,
@@ -3120,6 +3152,33 @@
             },
             {
               "version": "3.0.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock themes",
+      "description": "Enables six color themes in settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "ru.zdevs.zarchiver",
+          "name": "ZArchiver",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#8D6E63",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.0.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
