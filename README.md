@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.12.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**90 patches** across **35 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.13.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.13.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**93 patches** across **37 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -72,6 +72,8 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 33 | [**Trainline**](PATCHES.md#trainline-comthetrainline) | 1 | `443.0.0.186294`, `441.0.0.185329` | [`com.thetrainline`](https://play.google.com/store/apps/details?id=com.thetrainline) |
 | 34 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
 | 35 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
+| 36 | [**VPNify**](PATCHES.md#vpnify-comvpnfreehotspotsecurevpnify) | 2 | `2.3.0` | [`com.vpn.free.hotspot.secure.vpnify`](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) |
+| 37 | [**ZArchiver**](PATCHES.md#zarchiver-ruzdevszarchiver) | 1 | `1.0.10` | [`ru.zdevs.zarchiver`](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
 <!-- PATCHES_END -->
 
 ## 🙏 Credits

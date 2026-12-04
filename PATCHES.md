@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.12.0** (`main`) · **90 patches** across **35 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.13.0** (`main`) · **93 patches** across **37 apps** · back to [README](README.md)
 
 ---
 
@@ -406,5 +406,26 @@
 | **TuneIn Disable Ads** | Stops every bundled ad SDK from initializing, so banner, interstitial, rewarded, audio and app-open ads stay dormant. SDKs not bundled in the app are skipped safely. |
 | **TuneIn Disable Analytics &amp; Crash Reporting** | Stops Comscore, Firebase Analytics and Amazon APS metrics from collecting and uploading usage events, and blocks Bugsnag crash and breadcrumb delivery, so telemetry stays on the device. |
 | **TuneIn Reduce Tracking (manifest opt-outs)** | Adds Firebase analytics collection opt-outs and disables the tracking receivers and ad/analytics SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
+
+---
+
+## VPNify (com.vpn.free.hotspot.secure.vpnify)
+
+**Supported versions:** `2.3.0`
+
+| Patch | Details |
+|---|---|
+| **Disable rating prompt** | Stops the Google Play rating prompt from appearing. |
+| **Unlock premium** | Unlocks premium, removes ads and the free session time limit. |
+
+---
+
+## ZArchiver (ru.zdevs.zarchiver)
+
+**Supported versions:** `1.0.10`
+
+| Patch | Details |
+|---|---|
+| **Archive image thumbnails** | Enables the option to show image thumbnails inside archives. |
 
 ---

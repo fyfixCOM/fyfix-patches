@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "patches": [
     {
       "name": "Anti-delete messages",
@@ -141,6 +141,33 @@
           "targets": [
             {
               "version": "12.9.2.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Archive image thumbnails",
+      "description": "Enables the option to show image thumbnails inside archives.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "ru.zdevs.zarchiver",
+          "name": "ZArchiver",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#8D6E63",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.0.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -539,6 +566,33 @@
             },
             {
               "version": "12.8.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable rating prompt",
+      "description": "Stops the Google Play rating prompt from appearing.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.vpn.free.hotspot.secure.vpnify",
+          "name": "VPNify",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1E88E5",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.3.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2896,6 +2950,33 @@
           "targets": [
             {
               "version": "3.0.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium, removes ads and the free session time limit.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.vpn.free.hotspot.secure.vpnify",
+          "name": "VPNify",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#1E88E5",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.3.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.12.0...v1.13.0) (2026-12-04)
+
+### ✨ New Features
+
+* add VPNify (2.3.0) and ZArchiver archive thumbnails (1.0.10) ([4fe2a9b](https://github.com/fyfixCOM/fyfix-patches/commit/4fe2a9b56b8d0f6c11dbf3d8a91be003462bbdb7))
+
 ## [1.12.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.11.0...v1.12.0) (2026-12-04)
 
 ### ✨ New Features
