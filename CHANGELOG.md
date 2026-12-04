@@ -1,3 +1,10 @@
+## [1.10.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.9.0...v1.10.0) (2026-12-04)
+
+### ✨ New Features
+
+* add Trainline and Podcast Republic patches ([f91f845](https://github.com/fyfixCOM/fyfix-patches/commit/f91f845232e34bda7e684345b75e814ee0f6778f))
+* **audible:** add Hide membership upselling and Open Library on launch (26.41.07) ([1d40887](https://github.com/fyfixCOM/fyfix-patches/commit/1d40887ceb2ab760e891218ec6f80bd971f47c57))
+
 ## [1.9.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.8.0...v1.9.0) (2026-12-04)
 
 ### ✨ New Features

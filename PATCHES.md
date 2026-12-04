@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.9.0** (`main`) · **82 patches** across **30 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.10.0** (`main`) · **86 patches** across **33 apps** · back to [README](README.md)
 
 ---
 
@@ -21,6 +21,17 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Unlocks all premium missions — Lights On, Step &amp; Walk Off, Push-Up, Squats, Jumping Jack, and Wake Up check. |
+
+---
+
+## Audible (com.audible.application)
+
+**Supported versions:** `26.41.07` `26.41.06` `26.38.08` `26.30.05`
+
+| Patch | Details |
+|---|---|
+| **Hide membership upselling** | Hides the membership promotion on the Home screen and the free trial bottom sheet. |
+| **Open Library on launch** | Opens the Library tab instead of Home on launch. Applies only while signed in. |
 
 ---
 
@@ -212,6 +223,16 @@
 
 ---
 
+## Podcast Republic (com.itunestoppodcastplayer.app)
+
+**Supported versions:** `26.11.28R` `26.11.4R`
+
+| Patch | Details |
+|---|---|
+| **Remove ads** | Removes in-app ads and frees up banner space. |
+
+---
+
 ## Prompter Pal (com.solid.teleprompter)
 
 **Supported versions:** `6.8.2` `6.8.1`
@@ -322,6 +343,16 @@
 | Patch | Details |
 |---|---|
 | **TrackIt Premium** | Unlocks premium features. |
+
+---
+
+## Trainline (com.thetrainline)
+
+**Supported versions:** `443.0.0.186294` `441.0.0.185329`
+
+| Patch | Details |
+|---|---|
+| **Hide ads** | Removes the adverts shown between search results. |
 
 ---
 
