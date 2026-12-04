@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T18:29:58",
-  "description": "## [1.13.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.12.0...v1.13.0) (2026-12-04)\n\n### ✨ New Features\n\n* add VPNify (2.3.0) and ZArchiver archive thumbnails (1.0.10) ([4fe2a9b](https://github.com/fyfixCOM/fyfix-patches/commit/4fe2a9b56b8d0f6c11dbf3d8a91be003462bbdb7))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.13.0/patches-1.13.0.mpp",
+  "created_at": "2026-12-04T19:01:00",
+  "description": "## [1.14.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.13.0...v1.14.0) (2026-12-04)\n\n### ✨ New Features\n\n* add Temp Mail patches (ads & analytics) ([10e345a](https://github.com/fyfixCOM/fyfix-patches/commit/10e345ac23bd1f79d39497acc7727909223cc76d))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.14.0/patches-1.14.0.mpp",
   "signature_download_url": "",
-  "version": "1.13.0"
+  "version": "1.14.0"
 }
