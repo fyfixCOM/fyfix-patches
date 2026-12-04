@@ -44,6 +44,10 @@ public final class CommerceRewriter {
 
     private static final int PRODUCT_FIELD_MATCHES = 2;
 
+    private static final String[] SHOP_CONTAINER_KEYS = {
+        "products", "productItems", "skuList", "skuData", "goodsList", "ecommerceSku",
+    };
+
     private static final String[] PRODUCT_MARKERS = {
         "\"originalPrice\"", "\"productItems\"", "\"discount\"",
     };
@@ -95,6 +99,15 @@ public final class CommerceRewriter {
         }
     }
 
+    private static boolean isShoppingContainer(JSONObject entry) {
+        for (String key : SHOP_CONTAINER_KEYS) {
+            if (entry.has(key)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private static boolean prune(JSONObject object) throws JSONException {
         boolean changed = false;
         for (String name : names(object)) {
@@ -105,6 +118,13 @@ public final class CommerceRewriter {
                 changed |= pruneArray((JSONArray) value);
             }
         }
+        for (String key : SHOP_CONTAINER_KEYS) {
+            Object value = object.opt(key);
+            if (value instanceof JSONArray && ((JSONArray) value).length() == 0) {
+                object.remove(key);
+                changed = true;
+            }
+        }
         return changed;
     }
 
@@ -113,11 +133,12 @@ public final class CommerceRewriter {
         for (int i = entries.length() - 1; i >= 0; i--) {
             Object entry = entries.opt(i);
             if (entry instanceof JSONObject) {
-                if (holdsProduct((JSONObject) entry)) {
+                JSONObject object = (JSONObject) entry;
+                if (holdsProduct(object) || isShoppingContainer(object)) {
                     entries.remove(i);
                     changed = true;
                 } else {
-                    changed |= prune((JSONObject) entry);
+                    changed |= prune(object);
                 }
             } else if (entry instanceof JSONArray) {
                 changed |= pruneArray((JSONArray) entry);
@@ -158,7 +179,7 @@ public final class CommerceRewriter {
     }
 
     private static boolean holdsProduct(JSONObject object) throws JSONException {
-        if (looksLikeProduct(object)) {
+        if (looksLikeProduct(object) || isShoppingContainer(object)) {
             return true;
         }
         for (String name : names(object)) {
