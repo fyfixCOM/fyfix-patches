@@ -1,0 +1,87 @@
+# 🧩 FYFIX Patches
+
+**Revived community patches** for apps whose patch bundles were abandoned, archived or
+deleted. Premium unlocks, ad-free and privacy patches — built with the Morphe patcher,
+maintained by [fyfixCOM](https://github.com/fyfixCOM).
+
+## ❓ About
+
+When a patch repository is archived or deleted, its apps are left without any maintained
+patches. This bundle revives them: **24 apps**, from video editors and media players to
+VPN, productivity and messaging apps. Every patch is modular — pick only what you want.
+
+**Highlights:**
+
+- 🔓 **Premium unlocks** — TickTick, Truecaller, Proton VPN, MX Player Pro, MacroDroid,
+  SD Maid SE, PhotoGrid, Foodvisor, Doc Scanner and many more
+- 🚫 **Ad-free** — JioHotstar, Cricbuzz, CREX, Telegram & Plus Messenger
+- 🕵️ **Privacy** — telemetry and analytics neutralized in Proton VPN, Truecaller, Telegram
+- ▶️ **Playback** — JioHotstar: all codecs (H265/VP9/AV1), forced HDR10, screen mirroring, screenshots
+
+### How to use
+
+Add this repository as a patch source in Morphe Manager:
+
+<a href="https://morphe.software/add-source?github=fyfixCOM/fyfix-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
+
+or paste `https://github.com/fyfixCOM/fyfix-patches` in **Settings → Patch Sources**.
+You need the original APK of the app (e.g. from APKMirror) — Morphe walks you through it.
+
+## 🩹 Patches list
+
+<!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**62 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Alarmo**](PATCHES.md#alarmo-combytesongmissionalarm) | 1 | `1.3.8` | [`com.bytesong.missionalarm`](https://play.google.com/store/apps/details?id=com.bytesong.missionalarm) |
+| 2 | [**CREX - Just Cricket**](PATCHES.md#crex---just-cricket-incricketexchangeappcricketexchange) | 1 | `26.04.05` | [`in.cricketexchange.app.cricketexchange`](https://play.google.com/store/apps/details?id=in.cricketexchange.app.cricketexchange) |
+| 3 | [**Cricbuzz**](PATCHES.md#cricbuzz-comcricbuzzandroid) | 2 | `16.02.05` | [`com.cricbuzz.android`](https://play.google.com/store/apps/details?id=com.cricbuzz.android) |
+| 4 | [**Document Scanner**](PATCHES.md#document-scanner-comcvdocscanner) | 1 | `6.8.18` | [`com.cv.docscanner`](https://play.google.com/store/apps/details?id=com.cv.docscanner) |
+| 5 | [**Eyecon Caller ID &amp; Spam Block**](PATCHES.md#eyecon-caller-id--spam-block-comeyeconglobal) | 1 | `4.2026.04.05.1300` | [`com.eyecon.global`](https://play.google.com/store/apps/details?id=com.eyecon.global) |
+| 6 | [**Fing**](PATCHES.md#fing-comoverlookandroidfing) | 1 | `12.12.0` | [`com.overlook.android.fing`](https://play.google.com/store/apps/details?id=com.overlook.android.fing) |
+| 7 | [**Foodvisor**](PATCHES.md#foodvisor-iofoodvisorfoodvisor) | 1 | `7.0.0-3` | [`io.foodvisor.foodvisor`](https://play.google.com/store/apps/details?id=io.foodvisor.foodvisor) |
+| 8 | [**HabitKit**](PATCHES.md#habitkit-comroehlhabitkit) | 1 | `1.15.2` | [`com.roehl.habitkit`](https://play.google.com/store/apps/details?id=com.roehl.habitkit) |
+| 9 | [**JioHotstar**](PATCHES.md#jiohotstar-instartvhotstar) | 7 | `26.04.27.10` | [`in.startv.hotstar`](https://play.google.com/store/apps/details?id=in.startv.hotstar) |
+| 10 | [**Lumina Walls**](PATCHES.md#lumina-walls-comluminawallpapers) | 1 | `1.0.2.4`, `1.0.2.3` | [`com.lumina.wallpapers`](https://play.google.com/store/apps/details?id=com.lumina.wallpapers) |
+| 11 | [**MacroDroid**](PATCHES.md#macrodroid-comarlosoftmacrodroid) | 1 | `5.62.11` | [`com.arlosoft.macrodroid`](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) |
+| 12 | [**Mark**](PATCHES.md#mark-commarkoness_app) | 1 | `6.6` | [`com.markOne.ss_app`](https://play.google.com/store/apps/details?id=com.markOne.ss_app) |
+| 13 | [**MX Player Pro**](PATCHES.md#mx-player-pro-commxtechvideoplayerpro) | 1 | `1.93.4` | [`com.mxtech.videoplayer.pro`](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.pro) |
+| 14 | [**PhotoGrid**](PATCHES.md#photogrid-comroidappphotogrid) | 1 | `8.81` | [`com.roidapp.photogrid`](https://play.google.com/store/apps/details?id=com.roidapp.photogrid) |
+| 15 | [**Plus Messenger**](PATCHES.md#plus-messenger-orgtelegramplus) | 11 | `12.9.2.0` | [`org.telegram.plus`](https://play.google.com/store/apps/details?id=org.telegram.plus) |
+| 16 | [**Prompter Pal**](PATCHES.md#prompter-pal-comsolidteleprompter) | 1 | `6.8.2`, `6.8.1` | [`com.solid.teleprompter`](https://play.google.com/store/apps/details?id=com.solid.teleprompter) |
+| 17 | [**Proton VPN**](PATCHES.md#proton-vpn-chprotonvpnandroid) | 2 | `5.19.72.0`, `5.19.43.0` | [`ch.protonvpn.android`](https://play.google.com/store/apps/details?id=ch.protonvpn.android) |
+| 18 | [**SD Maid SE**](PATCHES.md#sd-maid-se-eudarkensdmse) | 1 | `1.7.3-rc0` | [`eu.darken.sdmse`](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
+| 19 | [**StarSense Explorer**](PATCHES.md#starsense-explorer-comcelestronskybox) | 1 | `2.0.2.3` | [`com.celestron.skybox`](https://play.google.com/store/apps/details?id=com.celestron.skybox) |
+| 20 | [**TaskManager**](PATCHES.md#taskmanager-comrktaskmanager) | 1 | `1.5.2` | [`com.rk.taskmanager`](https://play.google.com/store/apps/details?id=com.rk.taskmanager) |
+| 21 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 10 | `12.9.2`, `12.8.3` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
+| 22 | [**TickTick**](PATCHES.md#ticktick-comtickticktask) | 3 | `8.2.4.0`, `8.1.3.3`, `8.0.6.1` | [`com.ticktick.task`](https://play.google.com/store/apps/details?id=com.ticktick.task) |
+| 23 | [**TrackIt**](PATCHES.md#trackit-appvinztechtrackit) | 1 | `1.5.5` | [`app.vinztech.trackit`](https://play.google.com/store/apps/details?id=app.vinztech.trackit) |
+| 24 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
+<!-- PATCHES_END -->
+
+## 🙏 Credits
+
+- Revived from the archived [Paresh-Maheshwari/paresh-patches](https://github.com/Jonas8274/paresh-patches)
+  and [ameenalasady/ameen-morphe](https://github.com/ameenalasady/ameen-morphe) (both GPLv3).
+- Shared utility code from the [Morphe patches library](https://github.com/MorpheApp/morphe-patches-library) (GPLv3).
+- Built on the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template).
+
+## ⚠️ Disclaimer
+
+Community-made, unofficial, not affiliated with any app vendor or with the Morphe project.
+Patching modifies apps locally on your device; you are responsible for how you use the result.
+Never install pre-patched APKs from unknown sources — patch yourself with Morphe.
+
+## 🛠️ Building locally
+
+Requirements: JDK 21, Node.js LTS.
+
+```bash
+./gradlew buildAndroid generatePatchesList
+# bundle: patches/build/libs/patches-*.mpp
+```
+
+Licensed under the GNU General Public License v3.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).

@@ -1,0 +1,283 @@
+# Patches
+
+> Generated from `patches-list.json` — **v1.0.0** (`main`) · **62 patches** across **24 apps** · back to [README](README.md)
+
+---
+
+## Alarmo (com.bytesong.missionalarm)
+
+**Supported versions:** `1.3.8`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Unlocks all premium missions — Lights On, Step &amp; Walk Off, Push-Up, Squats, Jumping Jack, and Wake Up check. |
+
+---
+
+## CREX - Just Cricket (in.cricketexchange.app.cricketexchange)
+
+**Supported versions:** `26.04.05`
+
+| Patch | Details |
+|---|---|
+| **CREX Premium** | Unlocks premium features and removes ads. |
+
+---
+
+## Cricbuzz (com.cricbuzz.android)
+
+**Supported versions:** `16.02.05`
+
+| Patch | Details |
+|---|---|
+| **Cricbuzz Disable Ads** | Removes all ads including banner, interstitial, video, and app open ads. |
+| **Cricbuzz Premium** | Unlocks premium features like live streaming and premium articles. |
+
+---
+
+## Document Scanner (com.cv.docscanner)
+
+**Supported versions:** `6.8.18`
+
+| Patch | Details |
+|---|---|
+| **Doc Scanner Premium** | Unlocks all premium features, removes ads, and enables pro themes. |
+
+---
+
+## Eyecon Caller ID & Spam Block (com.eyecon.global)
+
+**Supported versions:** `4.2026.04.05.1300`
+
+| Patch | Details |
+|---|---|
+| **Eyecon Premium** | Unlocks premium features. |
+
+---
+
+## Fing (com.overlook.android.fing)
+
+**Supported versions:** `12.12.0`
+
+| Patch | Details |
+|---|---|
+| **Fing Premium** | Unlocks premium network tools and features. |
+
+---
+
+## Foodvisor (io.foodvisor.foodvisor)
+
+**Supported versions:** `7.0.0-3`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Unlocks premium features and diets. |
+
+---
+
+## HabitKit (com.roehl.habitkit)
+
+**Supported versions:** `1.15.2`
+
+| Patch | Details |
+|---|---|
+| **HabitKit Premium** | Unlocks all premium features. |
+
+---
+
+## JioHotstar (in.startv.hotstar)
+
+**Supported versions:** `26.04.27.10`
+
+| Patch | Details |
+|---|---|
+| **Bypass signature check** | Bypasses app signature verification to allow API access. |
+| **Enable all codecs** | Enables all video codecs (H265, VP9, AV1) and 4K resolution by bypassing blacklist and capability checks. |
+| **Enable screen mirroring** | Allows playback while screen mirroring or HDMI is connected. |
+| **Enable screenshots** | Removes screenshot and screen recording restrictions. |
+| **Force HDR10** | Forces HDR10 and HDR10+ playback on compatible devices by bypassing blacklist and capability checks. |
+| **Premium unlock** | Unlocks premium UI features, removes subscription nudges, and enables downloads. |
+| **Remove ads** | Removes pre-roll, mid-roll, and live match video ads. |
+
+---
+
+## Lumina Walls (com.lumina.wallpapers)
+
+**Supported versions:** `1.0.2.4` `1.0.2.3`
+
+| Patch | Details |
+|---|---|
+| **Lumina Premium** | Unlocks all premium wallpapers and categories. |
+
+---
+
+## MacroDroid (com.arlosoft.macrodroid)
+
+**Supported versions:** `5.62.11`
+
+| Patch | Details |
+|---|---|
+| **MacroDroid Premium** | Unlocks premium features and removes macro limits. |
+
+---
+
+## Mark (com.markOne.ss_app)
+
+**Supported versions:** `6.6`
+
+| Patch | Details |
+|---|---|
+| **Mark Premium** | Unlocks premium features and removes ads. |
+
+---
+
+## MX Player Pro (com.mxtech.videoplayer.pro)
+
+**Supported versions:** `1.93.4`
+
+| Patch | Details |
+|---|---|
+| **MX Player Pro License** | Bypasses license verification and signature checks in MX Player Pro. |
+
+---
+
+## PhotoGrid (com.roidapp.photogrid)
+
+**Supported versions:** `8.81`
+
+| Patch | Details |
+|---|---|
+| **Unlock Premium** | Unlocks all PhotoGrid premium features by making IabUtils always report the user as premium. |
+
+---
+
+## Plus Messenger (org.telegram.plus)
+
+**Supported versions:** `12.9.2.0`
+
+| Patch | Details |
+|---|---|
+| **Anti-delete messages** | Prevents deleted messages from being removed locally. |
+| **Anti-disappearing media** | Keeps view-once and self-destructing media viewable forever. |
+| **Anti-screenshot notification** | Blocks screenshot notifications from being sent to the other user. |
+| **Bypass channel restrictions** | Allows copying text, saving media, and opening blocked channels. Forwarding is server-side blocked and won't work. |
+| **Bypass integrity** | Bypasses integrity check to allow login on patched app. |
+| **Disable analytics** | Blocks all analytics and tracking. |
+| **Disable auto update** | Disables automatic app update checks. |
+| **Hide typing indicator** | Prevents typing status from being sent to other users. |
+| **Plus Premium** | Unlocks premium feature UI and shows premium badge on self only. |
+| **Remove ads** | Removes all ads including Plus banner ads and Telegram sponsored messages. |
+| **Restore push notifications** | Spoofs the original signing certificate so Firebase Cloud Messaging accepts the re-signed app and background notifications keep working. |
+
+---
+
+## Prompter Pal (com.solid.teleprompter)
+
+**Supported versions:** `6.8.2` `6.8.1`
+
+| Patch | Details |
+|---|---|
+| **Teleprompter Premium** | Unlocks premium features in Teleprompter Vlog &amp; Scripts app. |
+
+---
+
+## Proton VPN (ch.protonvpn.android)
+
+**Supported versions:** `5.19.72.0` `5.19.43.0`
+
+| Patch | Details |
+|---|---|
+| **Disable telemetry** | Blocks all telemetry, analytics, and observability data collection. |
+| **Proton VPN Premium** | Unlocks premium UI features: removes upsells, enables NetShield ad-blocker, hides upgrade prompts, shows free servers with premium interface (Plus badge, no speed limits display, all feature flags enabled). |
+
+---
+
+## SD Maid SE (eu.darken.sdmse)
+
+**Supported versions:** `1.7.3-rc0`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks SD Maid SE Pro features — full history, scheduled operations, extra options, custom rules. |
+
+---
+
+## StarSense Explorer (com.celestron.skybox)
+
+**Supported versions:** `2.0.2.3`
+
+| Patch | Details |
+|---|---|
+| **StarSense Unlock** | Bypasses the unlock code check to enable all features. |
+
+---
+
+## TaskManager (com.rk.taskmanager)
+
+**Supported versions:** `1.5.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock Pro** | Unlocks Pro features — auto refresh, advanced process management, and all settings. |
+
+---
+
+## Telegram (org.telegram.messenger.web)
+
+**Supported versions:** `12.9.2` `12.8.3`
+
+| Patch | Details |
+|---|---|
+| **Anti-delete messages** | Prevents deleted messages from being removed locally. |
+| **Anti-disappearing media** | Keeps view-once and self-destructing media viewable forever. |
+| **Bypass channel restrictions** | Allows opening copyrighted, sensitive, and temporarily disabled channels. |
+| **Bypass content restrictions** | Allows saving from restricted channels. |
+| **Bypass integrity** | Bypasses integrity check to allow login on patched app. |
+| **Disable auto update** | Disables automatic app update checks. |
+| **Download speed boost** | Increases download chunk size and max concurrent requests. |
+| **Hide typing indicator** | Hides your typing indicator from other users. |
+| **Remove ads** | Removes sponsored messages and video ads. |
+| **Telegram Premium** | Unlocks premium features. |
+
+---
+
+## TickTick (com.ticktick.task)
+
+**Supported versions:** `8.2.4.0` `8.1.3.3` `8.0.6.1`
+
+| Patch | Details |
+|---|---|
+| **Restore notifications** | Spoofs the original signing certificate so Firebase Cloud Messaging accepts the re-signed app and task/reminder notifications keep working. |
+| **Restore reminder alarms** | Restores task/reminder alarm scheduling on re-signed apps. |
+| **TickTick Premium** | Unlocks premium features, removes limits, and enables AI tools. |
+
+---
+
+## TrackIt (app.vinztech.trackit)
+
+**Supported versions:** `1.5.5`
+
+| Patch | Details |
+|---|---|
+| **TrackIt Premium** | Unlocks premium features. |
+
+---
+
+## Truecaller (com.truecaller)
+
+**Supported versions:** `26.10.6`
+
+| Patch | Details |
+|---|---|
+| **Disable telemetry** | Disables AppStartTracker and other telemetry points. |
+| **Disable update check** | Disables the in-app update check. |
+| **GMS sign-in bypass** | Forces SMS-based OTP verification instead of GMS SmsRetriever, fixing sign-in on re-signed APKs. |
+| **Hide Assistant tab** | Hides the Assistant tab from the bottom navigation bar. |
+| **Hide Family Protection button** | Hides the Family Protection button from the bottom navigation bar. |
+| **Hide Premium from settings** | Hides the Premium options from the settings and user details pages. |
+| **Hide Premium tab** | Hides the Premium tab from the bottom navigation bar. |
+| **Hide Scams tab** | Hides the Scams tab from the bottom navigation bar. |
+| **Neutralize third-party SDKs** | Disables telemetry, ad, and tracking SDK initializations. Fixes #84. |
+| **Truecaller Premium** | Unlocks premium features. |
+
+---
