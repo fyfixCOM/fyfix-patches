@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0** (`main`) · **71 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **73 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -141,7 +141,9 @@
 | **Hide BuzzBox** | Removes the BuzzBox tabs from the bottom navigation bar and the home screen. |
 | **Hide Midnight tab** | Removes the Midnight 18+ tab from the home screen. |
 | **Hide permanent notification** | Hides the permanent notification. |
+| **Reduce background activity** | Stops the push poller, the network report and the notification refresh service from waking MovieBox in the background. Downloads keep running. |
 | **Remove ads** | Removes ads. |
+| **Save downloads to phone** | Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them. |
 | **Unlock premium** | Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers. |
 
 ---
