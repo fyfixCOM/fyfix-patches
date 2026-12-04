@@ -1,3 +1,9 @@
+## [1.9.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.8.0...v1.9.0) (2026-12-04)
+
+### ✨ New Features
+
+* add Quitzilla, aCalendar and Quick Cursor patches ([1d6665a](https://github.com/fyfixCOM/fyfix-patches/commit/1d6665a092a9d86796a5eb08d2de222e8f3a2f89))
+
 ## [1.8.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.7.0...v1.8.0) (2026-12-04)
 
 ### ✨ New Features

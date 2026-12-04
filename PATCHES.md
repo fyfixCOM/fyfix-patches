@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.8.0** (`main`) · **79 patches** across **27 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.9.0** (`main`) · **82 patches** across **30 apps** · back to [README](README.md)
+
+---
+
+## aCalendar (org.withouthat.acalendar)
+
+**Supported versions:** `2.9.5` `2.9.6`
+
+| Patch | Details |
+|---|---|
+| **Unlock aCalendar+** | Unlocks public holidays, color schemes, business features and tasks, and removes ads. |
 
 ---
 
@@ -220,6 +230,26 @@
 |---|---|
 | **Disable telemetry** | Blocks all telemetry, analytics, and observability data collection. |
 | **Proton VPN Premium** | Unlocks premium UI features: removes upsells, enables NetShield ad-blocker, hides upgrade prompts, shows free servers with premium interface (Plus badge, no speed limits display, all feature flags enabled). |
+
+---
+
+## Quick Cursor (com.quickcursor)
+
+**Supported versions:** `3.4.2` `3.1.0` `3.0.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock pro** | Unlocks trigger, tracker and edge actions, floating tracker and cursor customization. |
+
+---
+
+## Quitzilla (com.despdev.quitzilla)
+
+**Supported versions:** `3.0.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and removes ads. |
 
 ---
 
