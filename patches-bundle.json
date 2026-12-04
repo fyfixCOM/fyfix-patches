@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T11:56:22",
-  "description": "## [1.1.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.0.0...v1.1.0) (2026-12-04)\n\n### ✨ New Features\n\n* add TuneIn Radio patches (ads, analytics & tracking) ([be5301a](https://github.com/fyfixCOM/fyfix-patches/commit/be5301af0c9d220ec431735c293d039d439a9d39))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-04T12:35:01",
+  "description": "## [1.2.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.1.0...v1.2.0) (2026-12-04)\n\n### ✨ New Features\n\n* **moviebox:** add MovieBox patches for 4.0.04.1127.03 ([60f5c9f](https://github.com/fyfixCOM/fyfix-patches/commit/60f5c9fb6c87bb22143fea72a02c26df53c6e770))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
