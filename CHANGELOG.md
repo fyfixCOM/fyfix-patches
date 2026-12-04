@@ -1,3 +1,9 @@
+## [1.8.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.7.0...v1.8.0) (2026-12-04)
+
+### ✨ New Features
+
+* **pcapdroid:** add PCAPdroid Unlock premium patch (2.0.5) ([e9afc7e](https://github.com/fyfixCOM/fyfix-patches/commit/e9afc7e23031ecf5672e0fe436b16bd99dccb0f5))
+
 ## [1.7.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.6.0...v1.7.0) (2026-12-04)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.7.0** (`main`) · **78 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.8.0** (`main`) · **79 patches** across **27 apps** · back to [README](README.md)
 
 ---
 
@@ -159,6 +159,16 @@
 | Patch | Details |
 |---|---|
 | **MX Player Pro License** | Bypasses license verification and signature checks in MX Player Pro. |
+
+---
+
+## PCAPdroid (com.emanuelef.remote_capture)
+
+**Supported versions:** `2.0.5`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks the firewall, malware detection and Pcapng format. Hides paid feature and donation links. |
 
 ---
 
