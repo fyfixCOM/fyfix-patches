@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "patches": [
     {
       "name": "Anti-delete messages",
@@ -1144,6 +1144,98 @@
     {
       "name": "Hide permanent notification",
       "description": "Hides the permanent notification.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.community.oneroom",
+          "name": "MovieBox",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#30E66D",
+          "signatures": [
+            "03d4b741632d136bc23e2de4c6adcdb7712f1980b619c183221801730bbd0410"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.0.04.1127.03",
+              "versionCodes": {
+                "ARM64_V8A": 50020139,
+                "ARMEABI_V7A": 50020139,
+                "X86_64": 50020139,
+                "X86": 50020139
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": "4.0.03.1020.03",
+              "versionCodes": {
+                "ARM64_V8A": 50020133,
+                "ARMEABI_V7A": 50020133,
+                "X86_64": 50020133,
+                "X86": 50020133
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide premium offers",
+      "description": "Removes the \"Invite friends, get premium free\" banner and button in the player, together with the remaining premium offer prompts.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.community.oneroom",
+          "name": "MovieBox",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#30E66D",
+          "signatures": [
+            "03d4b741632d136bc23e2de4c6adcdb7712f1980b619c183221801730bbd0410"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.0.04.1127.03",
+              "versionCodes": {
+                "ARM64_V8A": 50020139,
+                "ARMEABI_V7A": 50020139,
+                "X86_64": 50020139,
+                "X86": 50020139
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": "4.0.03.1020.03",
+              "versionCodes": {
+                "ARM64_V8A": 50020133,
+                "ARMEABI_V7A": 50020133,
+                "X86_64": 50020133,
+                "X86": 50020133
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide shopping",
+      "description": "Removes the Online Shopping rail from the home feed and the \"Shop While You Watch\" panel from the player.",
       "default": true,
       "category": null,
       "compatiblePackages": [

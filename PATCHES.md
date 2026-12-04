@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **73 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0** (`main`) · **75 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -141,6 +141,8 @@
 | **Hide BuzzBox** | Removes the BuzzBox tabs from the bottom navigation bar and the home screen. |
 | **Hide Midnight tab** | Removes the Midnight 18+ tab from the home screen. |
 | **Hide permanent notification** | Hides the permanent notification. |
+| **Hide premium offers** | Removes the "Invite friends, get premium free" banner and button in the player, together with the remaining premium offer prompts. |
+| **Hide shopping** | Removes the Online Shopping rail from the home feed and the "Shop While You Watch" panel from the player. |
 | **Reduce background activity** | Stops the push poller, the network report and the notification refresh service from waking MovieBox in the background. Downloads keep running. |
 | **Remove ads** | Removes ads. |
 | **Save downloads to phone** | Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them. |

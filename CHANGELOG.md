@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.3.0...v1.4.0) (2026-12-04)
+
+### ✨ New Features
+
+* **moviebox:** hide shopping rails and premium invite offers ([4077e52](https://github.com/fyfixCOM/fyfix-patches/commit/4077e5237bf6757e9fb877cdfd1b8cbbbdd00809))
+
 ## [1.3.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.2.0...v1.3.0) (2026-12-04)
 
 ### ✨ New Features
