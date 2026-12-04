@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/fyfixCOM/fyfix-patches/compare/v1.4.0...v1.4.1) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* **moviebox:** drop whole shop containers, not just product entries ([3982288](https://github.com/fyfixCOM/fyfix-patches/commit/398228809b85a849a2a9f5223c61c221cba401d1))
+
 ## [1.4.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.3.0...v1.4.0) (2026-12-04)
 
 ### ✨ New Features
