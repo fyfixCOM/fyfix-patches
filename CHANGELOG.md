@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.2.0...v1.3.0) (2026-12-04)
+
+### ✨ New Features
+
+* **moviebox:** sync to upstream v1.97.0 (background activity, save downloads) ([6ceb950](https://github.com/fyfixCOM/fyfix-patches/commit/6ceb950b5c35f2be2873963a6e8d0e4bdcf4d6de)), closes [#1271](https://github.com/fyfixCOM/fyfix-patches/issues/1271)
+
 ## [1.2.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.1.0...v1.2.0) (2026-12-04)
 
 ### ✨ New Features
