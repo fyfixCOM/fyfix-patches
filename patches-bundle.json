@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T15:50:56",
-  "description": "## [1.5.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.4.1...v1.5.0) (2026-12-04)\n\n### ✨ New Features\n\n* **moviebox:** remove telemetry, block remote config, extend ad blocking ([4965a93](https://github.com/fyfixCOM/fyfix-patches/commit/4965a93625036fc2b2bf55b8a9c09b9aef04fb5b))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.5.0/patches-1.5.0.mpp",
+  "created_at": "2026-12-04T16:36:39",
+  "description": "## [1.6.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.5.0...v1.6.0) (2026-12-04)\n\n### ✨ New Features\n\n* **protonvpn:** support 5.19.78.1 (getHasSubscription renamed to getSubscribed) ([d8e1dd8](https://github.com/fyfixCOM/fyfix-patches/commit/d8e1dd8ea1196085ad7f50a64287d2eeb2b87553))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.6.0/patches-1.6.0.mpp",
   "signature_download_url": "",
-  "version": "1.5.0"
+  "version": "1.6.0"
 }
