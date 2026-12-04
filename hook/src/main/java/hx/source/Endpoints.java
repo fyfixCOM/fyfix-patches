@@ -44,7 +44,15 @@ public final class Endpoints {
 
     static final String RESOURCE_LIST_V2 = "wefeed-mobile-bff/subject-api/resource/v2";
 
+    public static final String REMOTE_CONFIG = "wefeed-mobile-bff/app/config";
+
     static final String UPGRADE_NOTICE_PATH = "aoneroom.com/other/";
+
+    private static final String[] TELEMETRY_PATHS = {
+        "wefeed-mobile-bff/statistics/user-operation",
+        "wefeed-mobile-bff/retrieve_client_logs/report",
+        "wefeed-mobile-bff/client_logs_retrieve/config",
+    };
 
     private static final String ESCAPED_UPGRADE_NOTICE_PATH = "aoneroom.com\\/other\\/";
 
@@ -67,6 +75,22 @@ public final class Endpoints {
 
     public static boolean isResourceList(String path) {
         return matches(RESOURCE_LIST_PATTERN, path);
+    }
+
+    public static boolean isTelemetry(String path) {
+        if (path == null) {
+            return false;
+        }
+        for (String telemetry : TELEMETRY_PATHS) {
+            if (path.contains(telemetry)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public static boolean isRemoteConfig(String path) {
+        return path != null && path.contains(REMOTE_CONFIG);
     }
 
     public static boolean isResourcePosition(String path) {

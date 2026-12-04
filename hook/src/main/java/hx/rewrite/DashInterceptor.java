@@ -27,8 +27,10 @@ import java.util.Set;
 import android.net.Uri;
 import android.util.Log;
 import hx.ads.CommerceRewriter;
+import hx.config.RemoteConfigRewriter;
 import hx.ads.PromotionRewriter;
 import hx.okhttp.ChainInterceptor;
+import hx.okhttp.StubResponses;
 import hx.playback.PlayInfoRewriter;
 import hx.playback.ResourceListRewriter;
 import hx.premium.MemberInfoRewriter;
@@ -59,9 +61,13 @@ public final class DashInterceptor extends ChainInterceptor {
 
     private final boolean hidePremiumOffers;
 
+    private final boolean hideTelemetry;
+
+    private final boolean blockRemoteConfig;
+
     public DashInterceptor(ClassLoader loader, MovieBoxSource source, boolean routeDownloads,
             Set<String> hiddenHomeTabs, boolean premiumUnlocked, boolean hideShopping,
-            boolean hidePremiumOffers) {
+            boolean hidePremiumOffers, boolean hideTelemetry, boolean blockRemoteConfig) {
         super("MovieBoxDashInterceptor", "MovieBox interceptor failed");
         this.loader = loader;
         this.source = source;
@@ -70,6 +76,8 @@ public final class DashInterceptor extends ChainInterceptor {
         this.premiumUnlocked = premiumUnlocked;
         this.hideShopping = hideShopping;
         this.hidePremiumOffers = hidePremiumOffers;
+        this.hideTelemetry = hideTelemetry;
+        this.blockRemoteConfig = blockRemoteConfig;
     }
 
     @Override
@@ -78,6 +86,10 @@ public final class DashInterceptor extends ChainInterceptor {
         Object requestUrl = Reflect.call(request, "url");
         String url = String.valueOf(requestUrl);
         String path = (String) Reflect.call(requestUrl, "encodedPath");
+        if (this.hideTelemetry && Endpoints.isTelemetry(path)) {
+            Log.i(Logs.TAG, path + " blocked");
+            return StubResponses.emptyJson(this.loader, request);
+        }
         Object response = proceed(chain, request);
         Endpoint endpoint = classify(path);
         Object body = Reflect.call(response, "body");
@@ -115,7 +127,8 @@ public final class DashInterceptor extends ChainInterceptor {
     }
 
     private byte[] scrub(String path, byte[] bytes) {
-        if ((!this.hideShopping && !this.hidePremiumOffers) || !Endpoints.isApi(path)) {
+        boolean enabled = this.hideShopping || this.hidePremiumOffers || this.blockRemoteConfig;
+        if (!enabled || !Endpoints.isApi(path)) {
             return bytes;
         }
         try {
@@ -126,6 +139,9 @@ public final class DashInterceptor extends ChainInterceptor {
             }
             if (this.hidePremiumOffers && CommerceRewriter.mayCarryInviteOffers(rewritten)) {
                 rewritten = CommerceRewriter.withoutInviteOffers(rewritten);
+            }
+            if (this.blockRemoteConfig && Endpoints.isRemoteConfig(path)) {
+                rewritten = RemoteConfigRewriter.withoutOverrides(rewritten);
             }
             return rewritten.equals(text) ? bytes : rewritten.getBytes(StandardCharsets.UTF_8);
         } catch (RuntimeException ex) {

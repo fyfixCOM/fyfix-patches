@@ -67,6 +67,10 @@ public final class AppPatch {
 
     private static final String PREMIUM_OFFERS_MARKER = "hx_hide_premium_offers";
 
+    private static final String TELEMETRY_MARKER = "hx_remove_telemetry";
+
+    private static final String REMOTE_CONFIG_MARKER = "hx_block_remote_config";
+
     private static final RetrySchedule INSTALL_RETRIES = new RetrySchedule(200, 50L, 300, 1000L);
 
     private AppPatch() {
@@ -114,7 +118,8 @@ public final class AppPatch {
                 server.start();
             }
             DashInterceptor dash = new DashInterceptor(network.loader, source, routeDownloads, HomeTabs.readHidden(),
-                    premiumUnlocked, MarkerAsset.read(SHOPPING_MARKER), MarkerAsset.read(PREMIUM_OFFERS_MARKER));
+                    premiumUnlocked, MarkerAsset.read(SHOPPING_MARKER), MarkerAsset.read(PREMIUM_OFFERS_MARKER),
+                    MarkerAsset.read(TELEMETRY_MARKER), MarkerAsset.read(REMOTE_CONFIG_MARKER));
             Object dashProxy = ClientInterceptors.proxy(network.loader, dash);
             network.useClient(ClientInterceptors.addFirst(gatewayClient, dashProxy));
         } catch (ReflectiveOperationException | RuntimeException ex) {

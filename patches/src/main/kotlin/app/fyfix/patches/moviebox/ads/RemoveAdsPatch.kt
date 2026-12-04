@@ -33,6 +33,21 @@ private val AD_NAMES = mapOf(
     MOVIEBOX_4_0_04 to AdNames(adSettings = "Lzr/n;", adSettingsAdsOff = "h", adSceneTimeout = "u"),
 )
 
+private val PANGLE_LOADERS = listOf(
+    "Lcom/hisavana/pangle/executer/PangleVideo;" to "initVideo",
+    "Lcom/hisavana/pangle/executer/PangleBanner;" to "showBanner",
+    "Lcom/hisavana/pangle/executer/PangleNative;" to "initNative",
+    "Lcom/hisavana/pangle/executer/PangleInterstitial;" to "initInterstitial",
+    "Lcom/hisavana/pangle/executer/PangleSplash;" to "onSplashStartLoad",
+)
+
+private val AD_LOAD_CHECKS = listOf(
+    "Lcom/hisavana/pangle/executer/PangleVideo;" to "isLoaded",
+    "Lcom/hisavana/pangle/executer/PangleInterstitial;" to "isLoaded",
+    "Lcom/hisavana/mintegral/executer/MintegralVideo;" to "isLoaded",
+    "Lcom/hisavana/mintegral/executer/MintegralInterstitial;" to "isLoaded",
+)
+
 private val MINTEGRAL_LOADERS = listOf(
     "Lcom/hisavana/mintegral/executer/MintegralVideo;" to "initVideo",
     "Lcom/hisavana/mintegral/executer/MintegralBanner;" to "showBanner",
@@ -57,6 +72,8 @@ val removeAdsPatch = patch(
             method(names.adSettings, names.adSettingsAdsOff).returnEarly(true)
             method(AD_SCENE_CONFIG, names.adSceneTimeout).returnEarly(NO_AD_WAIT_SECONDS)
             MINTEGRAL_LOADERS.forEach { (holder, name) -> method(holder, name).returnEarly() }
+            PANGLE_LOADERS.forEach { (holder, name) -> methodOrNull(holder, name)?.returnEarly() }
+            AD_LOAD_CHECKS.forEach { (holder, name) -> methodOrNull(holder, name)?.returnEarly(false) }
         }
     }
 }
