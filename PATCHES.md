@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.5.0** (`main`) · **77 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.6.0** (`main`) · **77 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -204,7 +204,7 @@
 
 ## Proton VPN (ch.protonvpn.android)
 
-**Supported versions:** `5.19.72.0` `5.19.43.0`
+**Supported versions:** `5.19.78.1` `5.19.72.0` `5.19.43.0`
 
 | Patch | Details |
 |---|---|

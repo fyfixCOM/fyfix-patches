@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.5.0...v1.6.0) (2026-12-04)
+
+### ✨ New Features
+
+* **protonvpn:** support 5.19.78.1 (getHasSubscription renamed to getSubscribed) ([d8e1dd8](https://github.com/fyfixCOM/fyfix-patches/commit/d8e1dd8ea1196085ad7f50a64287d2eeb2b87553))
+
 ## [1.5.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.4.1...v1.5.0) (2026-12-04)
 
 ### ✨ New Features
