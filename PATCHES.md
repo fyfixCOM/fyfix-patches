@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.6.0** (`main`) · **77 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.7.0** (`main`) · **78 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -255,6 +255,7 @@
 | **Bypass content restrictions** | Allows saving from restricted channels. |
 | **Bypass integrity** | Bypasses integrity check to allow login on patched app. |
 | **Disable auto update** | Disables automatic app update checks. |
+| **Disable stories** | Stops stories completely: no story fetch from the server, no story rings or unread indicators in the chat list. Saves data and keeps your story views from being reported. |
 | **Download speed boost** | Increases download chunk size and max concurrent requests. |
 | **Hide typing indicator** | Hides your typing indicator from other users. |
 | **Remove ads** | Removes sponsored messages and video ads. |

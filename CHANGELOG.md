@@ -1,3 +1,9 @@
+## [1.7.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.6.0...v1.7.0) (2026-12-04)
+
+### ✨ New Features
+
+* **telegram:** add Disable stories patch (no story fetch, no rings), verified against 12.9.2 ([04e7bd5](https://github.com/fyfixCOM/fyfix-patches/commit/04e7bd5c132d040237c7b9b41853f6a2d80f83b4))
+
 ## [1.6.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.5.0...v1.6.0) (2026-12-04)
 
 ### ✨ New Features

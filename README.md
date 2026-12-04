@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.6.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.6.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**77 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.7.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.7.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**78 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 19 | [**SD Maid SE**](PATCHES.md#sd-maid-se-eudarkensdmse) | 1 | `1.7.3-rc0` | [`eu.darken.sdmse`](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
 | 20 | [**StarSense Explorer**](PATCHES.md#starsense-explorer-comcelestronskybox) | 1 | `2.0.2.3` | [`com.celestron.skybox`](https://play.google.com/store/apps/details?id=com.celestron.skybox) |
 | 21 | [**TaskManager**](PATCHES.md#taskmanager-comrktaskmanager) | 1 | `1.5.2` | [`com.rk.taskmanager`](https://play.google.com/store/apps/details?id=com.rk.taskmanager) |
-| 22 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 10 | `12.9.2`, `12.8.3` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
+| 22 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 11 | `12.9.2`, `12.8.3` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
 | 23 | [**TickTick**](PATCHES.md#ticktick-comtickticktask) | 3 | `8.2.4.0`, `8.1.3.3`, `8.0.6.1` | [`com.ticktick.task`](https://play.google.com/store/apps/details?id=com.ticktick.task) |
 | 24 | [**TrackIt**](PATCHES.md#trackit-appvinztechtrackit) | 1 | `1.5.5` | [`app.vinztech.trackit`](https://play.google.com/store/apps/details?id=app.vinztech.trackit) |
 | 25 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
