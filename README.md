@@ -32,7 +32,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**62 patches** across **24 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**65 patches** across **25 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -60,6 +60,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 22 | [**TickTick**](PATCHES.md#ticktick-comtickticktask) | 3 | `8.2.4.0`, `8.1.3.3`, `8.0.6.1` | [`com.ticktick.task`](https://play.google.com/store/apps/details?id=com.ticktick.task) |
 | 23 | [**TrackIt**](PATCHES.md#trackit-appvinztechtrackit) | 1 | `1.5.5` | [`app.vinztech.trackit`](https://play.google.com/store/apps/details?id=app.vinztech.trackit) |
 | 24 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
+| 25 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
 <!-- PATCHES_END -->
 
 ## 🙏 Credits

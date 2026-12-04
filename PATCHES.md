@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **62 patches** across **24 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **65 patches** across **25 apps** · back to [README](README.md)
 
 ---
 
@@ -279,5 +279,17 @@
 | **Hide Scams tab** | Hides the Scams tab from the bottom navigation bar. |
 | **Neutralize third-party SDKs** | Disables telemetry, ad, and tracking SDK initializations. Fixes #84. |
 | **Truecaller Premium** | Unlocks premium features. |
+
+---
+
+## TuneIn Radio (tunein.player)
+
+**Supported versions:** `43.0`
+
+| Patch | Details |
+|---|---|
+| **TuneIn Disable Ads** | Stops every bundled ad SDK from initializing, so banner, interstitial, rewarded, audio and app-open ads stay dormant. SDKs not bundled in the app are skipped safely. |
+| **TuneIn Disable Analytics &amp; Crash Reporting** | Stops Comscore, Firebase Analytics and Amazon APS metrics from collecting and uploading usage events, and blocks Bugsnag crash and breadcrumb delivery, so telemetry stays on the device. |
+| **TuneIn Reduce Tracking (manifest opt-outs)** | Adds Firebase analytics collection opt-outs and disables the tracking receivers and ad/analytics SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
