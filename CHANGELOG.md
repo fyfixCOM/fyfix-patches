@@ -1,3 +1,9 @@
+## [1.14.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.13.0...v1.14.0) (2026-12-04)
+
+### ✨ New Features
+
+* add Temp Mail patches (ads & analytics) ([10e345a](https://github.com/fyfixCOM/fyfix-patches/commit/10e345ac23bd1f79d39497acc7727909223cc76d))
+
 ## [1.13.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.12.0...v1.13.0) (2026-12-04)
 
 ### ✨ New Features

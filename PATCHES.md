@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.13.0** (`main`) · **93 patches** across **37 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.14.0** (`main`) · **96 patches** across **38 apps** · back to [README](README.md)
 
 ---
 
@@ -343,6 +343,18 @@
 | **Hide typing indicator** | Hides your typing indicator from other users. |
 | **Remove ads** | Removes sponsored messages and video ads. |
 | **Telegram Premium** | Unlocks premium features. |
+
+---
+
+## Temp Mail (com.tempmail)
+
+**Supported versions:** `4.12`
+
+| Patch | Details |
+|---|---|
+| **Temp Mail Disable Ads** | Stops Google Mobile Ads, AppLovin MAX and Start.io from initializing and loading ads, so banner, interstitial, rewarded, native and app-open ads stay dormant. SDKs not bundled in the app are skipped safely. |
+| **Temp Mail Disable Analytics** | Stops Firebase Analytics from logging events and Firebase Crashlytics from recording crashes and custom keys. SDKs not bundled in the app are skipped safely. |
+| **Temp Mail Reduce Tracking (manifest opt-outs)** | Adds Firebase Analytics and Crashlytics collection opt-outs and disables the analytics receiver plus the Google Mobile Ads and AppLovin init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
