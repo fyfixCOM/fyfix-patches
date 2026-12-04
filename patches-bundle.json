@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T17:42:35",
-  "description": "## [1.10.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.9.0...v1.10.0) (2026-12-04)\n\n### ✨ New Features\n\n* add Trainline and Podcast Republic patches ([f91f845](https://github.com/fyfixCOM/fyfix-patches/commit/f91f845232e34bda7e684345b75e814ee0f6778f))\n* **audible:** add Hide membership upselling and Open Library on launch (26.41.07) ([1d40887](https://github.com/fyfixCOM/fyfix-patches/commit/1d40887ceb2ab760e891218ec6f80bd971f47c57))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.10.0/patches-1.10.0.mpp",
+  "created_at": "2026-12-04T17:56:46",
+  "description": "## [1.11.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.10.0...v1.11.0) (2026-12-04)\n\n### ✨ New Features\n\n* add Glassify patches (unlock Pro, ads & analytics) ([81b63bc](https://github.com/fyfixCOM/fyfix-patches/commit/81b63bc39a59534cebac941f6053ad32290ecafd))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.11.0/patches-1.11.0.mpp",
   "signature_download_url": "",
-  "version": "1.10.0"
+  "version": "1.11.0"
 }
