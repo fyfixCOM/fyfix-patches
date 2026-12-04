@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.10.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.10.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**86 patches** across **33 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.11.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.11.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**89 patches** across **34 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -46,30 +46,31 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 7 | [**Eyecon Caller ID &amp; Spam Block**](PATCHES.md#eyecon-caller-id--spam-block-comeyeconglobal) | 1 | `4.2026.04.05.1300` | [`com.eyecon.global`](https://play.google.com/store/apps/details?id=com.eyecon.global) |
 | 8 | [**Fing**](PATCHES.md#fing-comoverlookandroidfing) | 1 | `12.12.0` | [`com.overlook.android.fing`](https://play.google.com/store/apps/details?id=com.overlook.android.fing) |
 | 9 | [**Foodvisor**](PATCHES.md#foodvisor-iofoodvisorfoodvisor) | 1 | `7.0.0-3` | [`io.foodvisor.foodvisor`](https://play.google.com/store/apps/details?id=io.foodvisor.foodvisor) |
-| 10 | [**HabitKit**](PATCHES.md#habitkit-comroehlhabitkit) | 1 | `1.15.2` | [`com.roehl.habitkit`](https://play.google.com/store/apps/details?id=com.roehl.habitkit) |
-| 11 | [**JioHotstar**](PATCHES.md#jiohotstar-instartvhotstar) | 7 | `26.04.27.10` | [`in.startv.hotstar`](https://play.google.com/store/apps/details?id=in.startv.hotstar) |
-| 12 | [**Lumina Walls**](PATCHES.md#lumina-walls-comluminawallpapers) | 1 | `1.0.2.4`, `1.0.2.3` | [`com.lumina.wallpapers`](https://play.google.com/store/apps/details?id=com.lumina.wallpapers) |
-| 13 | [**MacroDroid**](PATCHES.md#macrodroid-comarlosoftmacrodroid) | 1 | `5.62.11` | [`com.arlosoft.macrodroid`](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) |
-| 14 | [**Mark**](PATCHES.md#mark-commarkoness_app) | 1 | `6.6` | [`com.markOne.ss_app`](https://play.google.com/store/apps/details?id=com.markOne.ss_app) |
-| 15 | [**MovieBox**](PATCHES.md#moviebox-comcommunityoneroom) | 12 | `4.0.04.1127.03`, `4.0.03.1020.03` | [`com.community.oneroom`](https://play.google.com/store/apps/details?id=com.community.oneroom) |
-| 16 | [**MX Player Pro**](PATCHES.md#mx-player-pro-commxtechvideoplayerpro) | 1 | `1.93.4` | [`com.mxtech.videoplayer.pro`](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.pro) |
-| 17 | [**PCAPdroid**](PATCHES.md#pcapdroid-comemanuelefremote_capture) | 1 | `2.0.5` | [`com.emanuelef.remote_capture`](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) |
-| 18 | [**PhotoGrid**](PATCHES.md#photogrid-comroidappphotogrid) | 1 | `8.81` | [`com.roidapp.photogrid`](https://play.google.com/store/apps/details?id=com.roidapp.photogrid) |
-| 19 | [**Plus Messenger**](PATCHES.md#plus-messenger-orgtelegramplus) | 11 | `12.9.2.0` | [`org.telegram.plus`](https://play.google.com/store/apps/details?id=org.telegram.plus) |
-| 20 | [**Podcast Republic**](PATCHES.md#podcast-republic-comitunestoppodcastplayerapp) | 1 | `26.11.28R`, `26.11.4R` | [`com.itunestoppodcastplayer.app`](https://play.google.com/store/apps/details?id=com.itunestoppodcastplayer.app) |
-| 21 | [**Prompter Pal**](PATCHES.md#prompter-pal-comsolidteleprompter) | 1 | `6.8.2`, `6.8.1` | [`com.solid.teleprompter`](https://play.google.com/store/apps/details?id=com.solid.teleprompter) |
-| 22 | [**Proton VPN**](PATCHES.md#proton-vpn-chprotonvpnandroid) | 2 | `5.19.78.1`, `5.19.72.0`, `5.19.43.0` | [`ch.protonvpn.android`](https://play.google.com/store/apps/details?id=ch.protonvpn.android) |
-| 23 | [**Quick Cursor**](PATCHES.md#quick-cursor-comquickcursor) | 1 | `3.4.2`, `3.1.0`, `3.0.2` | [`com.quickcursor`](https://play.google.com/store/apps/details?id=com.quickcursor) |
-| 24 | [**Quitzilla**](PATCHES.md#quitzilla-comdespdevquitzilla) | 1 | `3.0.2` | [`com.despdev.quitzilla`](https://play.google.com/store/apps/details?id=com.despdev.quitzilla) |
-| 25 | [**SD Maid SE**](PATCHES.md#sd-maid-se-eudarkensdmse) | 1 | `1.7.3-rc0` | [`eu.darken.sdmse`](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
-| 26 | [**StarSense Explorer**](PATCHES.md#starsense-explorer-comcelestronskybox) | 1 | `2.0.2.3` | [`com.celestron.skybox`](https://play.google.com/store/apps/details?id=com.celestron.skybox) |
-| 27 | [**TaskManager**](PATCHES.md#taskmanager-comrktaskmanager) | 1 | `1.5.2` | [`com.rk.taskmanager`](https://play.google.com/store/apps/details?id=com.rk.taskmanager) |
-| 28 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 11 | `12.9.2`, `12.8.3` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
-| 29 | [**TickTick**](PATCHES.md#ticktick-comtickticktask) | 3 | `8.2.4.0`, `8.1.3.3`, `8.0.6.1` | [`com.ticktick.task`](https://play.google.com/store/apps/details?id=com.ticktick.task) |
-| 30 | [**TrackIt**](PATCHES.md#trackit-appvinztechtrackit) | 1 | `1.5.5` | [`app.vinztech.trackit`](https://play.google.com/store/apps/details?id=app.vinztech.trackit) |
-| 31 | [**Trainline**](PATCHES.md#trainline-comthetrainline) | 1 | `443.0.0.186294`, `441.0.0.185329` | [`com.thetrainline`](https://play.google.com/store/apps/details?id=com.thetrainline) |
-| 32 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
-| 33 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
+| 10 | [**Glassify**](PATCHES.md#glassify-commahmoudzadahglassifywidgets) | 3 | `1.7.1` | [`com.mahmoudzadah.glassifywidgets`](https://play.google.com/store/apps/details?id=com.mahmoudzadah.glassifywidgets) |
+| 11 | [**HabitKit**](PATCHES.md#habitkit-comroehlhabitkit) | 1 | `1.15.2` | [`com.roehl.habitkit`](https://play.google.com/store/apps/details?id=com.roehl.habitkit) |
+| 12 | [**JioHotstar**](PATCHES.md#jiohotstar-instartvhotstar) | 7 | `26.04.27.10` | [`in.startv.hotstar`](https://play.google.com/store/apps/details?id=in.startv.hotstar) |
+| 13 | [**Lumina Walls**](PATCHES.md#lumina-walls-comluminawallpapers) | 1 | `1.0.2.4`, `1.0.2.3` | [`com.lumina.wallpapers`](https://play.google.com/store/apps/details?id=com.lumina.wallpapers) |
+| 14 | [**MacroDroid**](PATCHES.md#macrodroid-comarlosoftmacrodroid) | 1 | `5.62.11` | [`com.arlosoft.macrodroid`](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) |
+| 15 | [**Mark**](PATCHES.md#mark-commarkoness_app) | 1 | `6.6` | [`com.markOne.ss_app`](https://play.google.com/store/apps/details?id=com.markOne.ss_app) |
+| 16 | [**MovieBox**](PATCHES.md#moviebox-comcommunityoneroom) | 12 | `4.0.04.1127.03`, `4.0.03.1020.03` | [`com.community.oneroom`](https://play.google.com/store/apps/details?id=com.community.oneroom) |
+| 17 | [**MX Player Pro**](PATCHES.md#mx-player-pro-commxtechvideoplayerpro) | 1 | `1.93.4` | [`com.mxtech.videoplayer.pro`](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.pro) |
+| 18 | [**PCAPdroid**](PATCHES.md#pcapdroid-comemanuelefremote_capture) | 1 | `2.0.5` | [`com.emanuelef.remote_capture`](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) |
+| 19 | [**PhotoGrid**](PATCHES.md#photogrid-comroidappphotogrid) | 1 | `8.81` | [`com.roidapp.photogrid`](https://play.google.com/store/apps/details?id=com.roidapp.photogrid) |
+| 20 | [**Plus Messenger**](PATCHES.md#plus-messenger-orgtelegramplus) | 11 | `12.9.2.0` | [`org.telegram.plus`](https://play.google.com/store/apps/details?id=org.telegram.plus) |
+| 21 | [**Podcast Republic**](PATCHES.md#podcast-republic-comitunestoppodcastplayerapp) | 1 | `26.11.28R`, `26.11.4R` | [`com.itunestoppodcastplayer.app`](https://play.google.com/store/apps/details?id=com.itunestoppodcastplayer.app) |
+| 22 | [**Prompter Pal**](PATCHES.md#prompter-pal-comsolidteleprompter) | 1 | `6.8.2`, `6.8.1` | [`com.solid.teleprompter`](https://play.google.com/store/apps/details?id=com.solid.teleprompter) |
+| 23 | [**Proton VPN**](PATCHES.md#proton-vpn-chprotonvpnandroid) | 2 | `5.19.78.1`, `5.19.72.0`, `5.19.43.0` | [`ch.protonvpn.android`](https://play.google.com/store/apps/details?id=ch.protonvpn.android) |
+| 24 | [**Quick Cursor**](PATCHES.md#quick-cursor-comquickcursor) | 1 | `3.4.2`, `3.1.0`, `3.0.2` | [`com.quickcursor`](https://play.google.com/store/apps/details?id=com.quickcursor) |
+| 25 | [**Quitzilla**](PATCHES.md#quitzilla-comdespdevquitzilla) | 1 | `3.0.2` | [`com.despdev.quitzilla`](https://play.google.com/store/apps/details?id=com.despdev.quitzilla) |
+| 26 | [**SD Maid SE**](PATCHES.md#sd-maid-se-eudarkensdmse) | 1 | `1.7.3-rc0` | [`eu.darken.sdmse`](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
+| 27 | [**StarSense Explorer**](PATCHES.md#starsense-explorer-comcelestronskybox) | 1 | `2.0.2.3` | [`com.celestron.skybox`](https://play.google.com/store/apps/details?id=com.celestron.skybox) |
+| 28 | [**TaskManager**](PATCHES.md#taskmanager-comrktaskmanager) | 1 | `1.5.2` | [`com.rk.taskmanager`](https://play.google.com/store/apps/details?id=com.rk.taskmanager) |
+| 29 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 11 | `12.9.2`, `12.8.3` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
+| 30 | [**TickTick**](PATCHES.md#ticktick-comtickticktask) | 3 | `8.2.4.0`, `8.1.3.3`, `8.0.6.1` | [`com.ticktick.task`](https://play.google.com/store/apps/details?id=com.ticktick.task) |
+| 31 | [**TrackIt**](PATCHES.md#trackit-appvinztechtrackit) | 1 | `1.5.5` | [`app.vinztech.trackit`](https://play.google.com/store/apps/details?id=app.vinztech.trackit) |
+| 32 | [**Trainline**](PATCHES.md#trainline-comthetrainline) | 1 | `443.0.0.186294`, `441.0.0.185329` | [`com.thetrainline`](https://play.google.com/store/apps/details?id=com.thetrainline) |
+| 33 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
+| 34 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
 <!-- PATCHES_END -->
 
 ## 🙏 Credits

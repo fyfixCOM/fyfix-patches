@@ -1,3 +1,9 @@
+## [1.11.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.10.0...v1.11.0) (2026-12-04)
+
+### ✨ New Features
+
+* add Glassify patches (unlock Pro, ads & analytics) ([81b63bc](https://github.com/fyfixCOM/fyfix-patches/commit/81b63bc39a59534cebac941f6053ad32290ecafd))
+
 ## [1.10.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.9.0...v1.10.0) (2026-12-04)
 
 ### ✨ New Features

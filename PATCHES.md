@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.10.0** (`main`) · **86 patches** across **33 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.11.0** (`main`) · **89 patches** across **34 apps** · back to [README](README.md)
 
 ---
 
@@ -93,6 +93,18 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Unlocks premium features and diets. |
+
+---
+
+## Glassify (com.mahmoudzadah.glassifywidgets)
+
+**Supported versions:** `1.7.1`
+
+| Patch | Details |
+|---|---|
+| **Glassify Disable Ads &amp; Analytics** | Stops Google Mobile Ads from initializing and loading ads, and stops Firebase Analytics and Crashlytics from collecting and uploading usage and crash data. SDKs not bundled in the app are skipped safely. |
+| **Glassify Reduce Tracking (manifest opt-outs)** | Adds Firebase Analytics and Crashlytics collection opt-outs and disables the analytics receiver and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
+| **Glassify Unlock Pro** | Unlocks every Pro feature: app-wide Pro mode, all Pro widgets and the exclusive widgets. |
 
 ---
 
