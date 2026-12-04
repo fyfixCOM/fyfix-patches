@@ -12,7 +12,7 @@ import app.morphe.patcher.patch.AvailabilityResolver
 import app.morphe.patcher.patch.InstallerType
 import app.morphe.patcher.patch.PatchAvailability
 
-private val requireArm64 = AvailabilityResolver { _, architecture ->
+internal val requireArm64 = AvailabilityResolver { _, architecture ->
     if (architecture == ApkArchitecture.UNIVERSAL || architecture == ApkArchitecture.ARM64_V8A) {
         PatchAvailability.ENABLED
     } else {
