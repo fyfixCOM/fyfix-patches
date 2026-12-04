@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.4.1** (`main`) · **75 patches** across **26 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.5.0** (`main`) · **77 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -137,6 +137,7 @@
 
 | Patch | Details |
 |---|---|
+| **Block remote config** | Drops hot patch descriptors and promotion overrides from the app/config responses, so the server cannot switch back on what the other patches turned off. Hot patches are already disabled by the Playback patch. |
 | **Disable update prompts** | Removes update prompts and forced updates. |
 | **Hide BuzzBox** | Removes the BuzzBox tabs from the bottom navigation bar and the home screen. |
 | **Hide Midnight tab** | Removes the Midnight 18+ tab from the home screen. |
@@ -145,6 +146,7 @@
 | **Hide shopping** | Removes the Online Shopping rail from the home feed and the "Shop While You Watch" panel from the player. |
 | **Reduce background activity** | Stops the push poller, the network report and the notification refresh service from waking MovieBox in the background. Downloads keep running. |
 | **Remove ads** | Removes ads. |
+| **Remove telemetry** | Blocks the usage report and the client log upload, so MovieBox stops sending playback, search and device reports to its statistics endpoints. |
 | **Save downloads to phone** | Adds Save to phone to Downloads. It copies finished movies and episodes to Movies/MovieBox, where any video player can open them. |
 | **Unlock premium** | Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers. |
 

@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.4.1](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.4.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**75 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.5.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.5.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**77 patches** across **26 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 10 | [**Lumina Walls**](PATCHES.md#lumina-walls-comluminawallpapers) | 1 | `1.0.2.4`, `1.0.2.3` | [`com.lumina.wallpapers`](https://play.google.com/store/apps/details?id=com.lumina.wallpapers) |
 | 11 | [**MacroDroid**](PATCHES.md#macrodroid-comarlosoftmacrodroid) | 1 | `5.62.11` | [`com.arlosoft.macrodroid`](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) |
 | 12 | [**Mark**](PATCHES.md#mark-commarkoness_app) | 1 | `6.6` | [`com.markOne.ss_app`](https://play.google.com/store/apps/details?id=com.markOne.ss_app) |
-| 13 | [**MovieBox**](PATCHES.md#moviebox-comcommunityoneroom) | 10 | `4.0.04.1127.03`, `4.0.03.1020.03` | [`com.community.oneroom`](https://play.google.com/store/apps/details?id=com.community.oneroom) |
+| 13 | [**MovieBox**](PATCHES.md#moviebox-comcommunityoneroom) | 12 | `4.0.04.1127.03`, `4.0.03.1020.03` | [`com.community.oneroom`](https://play.google.com/store/apps/details?id=com.community.oneroom) |
 | 14 | [**MX Player Pro**](PATCHES.md#mx-player-pro-commxtechvideoplayerpro) | 1 | `1.93.4` | [`com.mxtech.videoplayer.pro`](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.pro) |
 | 15 | [**PhotoGrid**](PATCHES.md#photogrid-comroidappphotogrid) | 1 | `8.81` | [`com.roidapp.photogrid`](https://play.google.com/store/apps/details?id=com.roidapp.photogrid) |
 | 16 | [**Plus Messenger**](PATCHES.md#plus-messenger-orgtelegramplus) | 11 | `12.9.2.0` | [`org.telegram.plus`](https://play.google.com/store/apps/details?id=org.telegram.plus) |

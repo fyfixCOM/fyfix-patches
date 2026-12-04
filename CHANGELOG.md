@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.4.1...v1.5.0) (2026-12-04)
+
+### ✨ New Features
+
+* **moviebox:** remove telemetry, block remote config, extend ad blocking ([4965a93](https://github.com/fyfixCOM/fyfix-patches/commit/4965a93625036fc2b2bf55b8a9c09b9aef04fb5b))
+
 ## [1.4.1](https://github.com/fyfixCOM/fyfix-patches/compare/v1.4.0...v1.4.1) (2026-12-04)
 
 ### 🐛 Bug Fixes
