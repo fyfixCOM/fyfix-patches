@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T00:00:00",
-  "description": "## 1.0.0 (2026-12-04)\n\n### \u2728 New Features\n\n* initial release \u2014 revived patches for 24 abandoned apps",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-04T11:56:22",
+  "description": "## [1.1.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.0.0...v1.1.0) (2026-12-04)\n\n### ✨ New Features\n\n* add TuneIn Radio patches (ads, analytics & tracking) ([be5301a](https://github.com/fyfixCOM/fyfix-patches/commit/be5301af0c9d220ec431735c293d039d439a9d39))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
