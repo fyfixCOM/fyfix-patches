@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T19:01:00",
-  "description": "## [1.14.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.13.0...v1.14.0) (2026-12-04)\n\n### ✨ New Features\n\n* add Temp Mail patches (ads & analytics) ([10e345a](https://github.com/fyfixCOM/fyfix-patches/commit/10e345ac23bd1f79d39497acc7727909223cc76d))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.14.0/patches-1.14.0.mpp",
+  "created_at": "2026-12-04T19:06:21",
+  "description": "## [1.15.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.14.0...v1.15.0) (2026-12-04)\n\n### ✨ New Features\n\n* add KWGT (3.82b621115) Unlock Pro and ZArchiver Unlock themes (1.0.10) ([e63927d](https://github.com/fyfixCOM/fyfix-patches/commit/e63927dc95fd46b4b0c608ad67049d5799320f1d))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.15.0/patches-1.15.0.mpp",
   "signature_download_url": "",
-  "version": "1.14.0"
+  "version": "1.15.0"
 }
