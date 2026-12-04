@@ -975,6 +975,108 @@
       "options": []
     },
     {
+      "name": "Glassify Disable Ads & Analytics",
+      "description": "Stops Google Mobile Ads from initializing and loading ads, and stops Firebase Analytics and Crashlytics from collecting and uploading usage and crash data. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mahmoudzadah.glassifywidgets",
+          "name": "Glassify",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#455A64",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Glassify Reduce Tracking (manifest opt-outs)",
+      "description": "Adds Firebase Analytics and Crashlytics collection opt-outs and disables the analytics receiver and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mahmoudzadah.glassifywidgets",
+          "name": "Glassify",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#455A64",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Glassify Unlock Pro",
+      "description": "Unlocks every Pro feature: app-wide Pro mode, all Pro widgets and the exclusive widgets.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mahmoudzadah.glassifywidgets",
+          "name": "Glassify",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#455A64",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "HabitKit Premium",
       "description": "Unlocks all premium features.",
       "default": true,
