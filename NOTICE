@@ -33,6 +33,13 @@ the GNU General Public License version 3:
 - MorpheApp/morphe-patches-library — BytecodeUtils, FreeRegisterProvider and related
   utility code (file-level attribution headers preserved in each source file)
 - MorpheApp/morphe-patches-template — project scaffolding
+- hxreborn/morphe-patches (v1.93.0) — the MovieBox patch set, the Ijiami payload editor
+  (app/fyfix/internal/misc/ijiami), the DASH playback hook, and the bundled MovieBox
+  resources: patches/src/main/resources/moviebox/dashhook.dex (compiled from that
+  repository's extensions/moviebox Java sources) and patches/src/main/resources/ijiami
+  (boot.dex plus the libhxpatch-*.so packer hook libraries). Copyright (C) 2026 hxreborn
+  and rushiranpise. File-level attribution headers are preserved in every vendored source
+  file; the libhxpatch-*.so binaries are redistributed unmodified.
 
 The "Morphe" name and trademarks belong to the Morphe project and are used here only
 to describe compatibility with the Morphe patcher.

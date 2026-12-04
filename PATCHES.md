@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **65 patches** across **25 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **71 patches** across **26 apps** · back to [README](README.md)
 
 ---
 
@@ -128,6 +128,21 @@
 | Patch | Details |
 |---|---|
 | **Mark Premium** | Unlocks premium features and removes ads. |
+
+---
+
+## MovieBox (com.community.oneroom)
+
+**Supported versions:** `4.0.04.1127.03`, `4.0.03.1020.03`
+
+| Patch | Details |
+|---|---|
+| **Disable update prompts** | Removes update prompts and forced updates. |
+| **Hide BuzzBox** | Removes the BuzzBox tabs from the bottom navigation bar and the home screen. |
+| **Hide Midnight tab** | Removes the Midnight 18+ tab from the home screen. |
+| **Hide permanent notification** | Hides the permanent notification. |
+| **Remove ads** | Removes ads. |
+| **Unlock premium** | Unlocks premium, unlimited playback time, unlimited downloads, every resolution and the Laboratory menu, and removes membership offers. |
 
 ---
 
