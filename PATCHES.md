@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.18.0** (`main`) · **107 patches** across **43 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.19.0** (`main`) · **111 patches** across **44 apps** · back to [README](README.md)
 
 ---
 
@@ -257,6 +257,19 @@
 | Patch | Details |
 |---|---|
 | **MX Player Pro License** | Bypasses license verification and signature checks in MX Player Pro. |
+
+---
+
+## NeoFilm (com.zerodev.neofilm)
+
+**Supported versions:** `1.7.1`
+
+| Patch | Details |
+|---|---|
+| **NeoFilm Disable Crash Reporting** | Stops NeoFilm from force-enabling Firebase Crashlytics collection and from reporting camera and DataStore failures. SDKs not bundled in the app are skipped safely. |
+| **NeoFilm License Check** | Stops NeoFilm from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check. |
+| **NeoFilm Reduce Tracking (manifest opt-outs)** | Adds the Firebase Crashlytics collection opt-out and disables the Data Transport alarm receiver that schedules telemetry uploads. Activities and services are left untouched, so this patch cannot crash the app. |
+| **Unlock NeoFilm Pro** | Unlocks the NeoFilm Pro camera controls — manual focus, RAW, HDR, aspect ratio, film stocks and the studio features — by making the app's Pro status flow always report an active subscription. |
 
 ---
 

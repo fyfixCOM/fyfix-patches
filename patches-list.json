@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "patches": [
     {
       "name": "Aloha Disable Tracking",
@@ -1929,6 +1929,123 @@
       "options": []
     },
     {
+      "name": "NeoFilm Disable Crash Reporting",
+      "description": "Stops NeoFilm from force-enabling Firebase Crashlytics collection and from reporting camera and DataStore failures. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.zerodev.neofilm",
+          "name": "NeoFilm",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#141414",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": {
+                "ARM64_V8A": 55,
+                "ARMEABI_V7A": 55,
+                "X86_64": 55,
+                "X86": 55
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "NeoFilm License Check",
+      "description": "Stops NeoFilm from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.zerodev.neofilm",
+          "name": "NeoFilm",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#141414",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": {
+                "ARM64_V8A": 55,
+                "ARMEABI_V7A": 55,
+                "X86_64": 55,
+                "X86": 55
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "NeoFilm Reduce Tracking (manifest opt-outs)",
+      "description": "Adds the Firebase Crashlytics collection opt-out and disables the Data Transport alarm receiver that schedules telemetry uploads. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.zerodev.neofilm",
+          "name": "NeoFilm",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#141414",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": {
+                "ARM64_V8A": 55,
+                "ARMEABI_V7A": 55,
+                "X86_64": 55,
+                "X86": 55
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Neutralize third-party SDKs",
       "description": "Disables telemetry, ad, and tracking SDK initializations. Fixes #84.",
       "default": true,
@@ -2961,6 +3078,45 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock NeoFilm Pro",
+      "description": "Unlocks the NeoFilm Pro camera controls — manual focus, RAW, HDR, aspect ratio, film stocks and the studio features — by making the app's Pro status flow always report an active subscription.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.zerodev.neofilm",
+          "name": "NeoFilm",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#141414",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.7.1",
+              "versionCodes": {
+                "ARM64_V8A": 55,
+                "ARMEABI_V7A": 55,
+                "X86_64": 55,
+                "X86": 55
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             },
             {

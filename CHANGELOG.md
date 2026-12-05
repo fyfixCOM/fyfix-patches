@@ -1,3 +1,9 @@
+## [1.19.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.18.0...v1.19.0) (2026-12-05)
+
+### ✨ New Features
+
+* add NeoFilm patches (license check, pro unlock, crash reporting) ([3a6dc40](https://github.com/fyfixCOM/fyfix-patches/commit/3a6dc405c307e3e66db1bfcb0701da447be418e6))
+
 ## [1.18.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.17.0...v1.18.0) (2026-12-05)
 
 ### ✨ New Features
