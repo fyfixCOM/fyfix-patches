@@ -1472,6 +1472,17 @@ internal object AppCompatibilities {
         ),
     )
 
+    val NEOFILM = Compatibility(
+        name = "NeoFilm",
+        packageName = "com.zerodev.neofilm",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x141414,
+        signatures = setOf(
+            "e7d22f43386f60054eb26320bd1a579a5a27c4403badca2c9e9f5b096490127f",
+        ),
+        targets = listOf(AppTarget(version = "1.7.1", versionCode = 55, minSdk = 26)),
+    )
+
     val NEETPREP = Compatibility(
         name = "NEETprep",
         packageName = "com.lernr.app",
