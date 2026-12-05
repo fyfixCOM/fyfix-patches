@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.17.0** (`main`) · **103 patches** across **42 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.18.0** (`main`) · **107 patches** across **43 apps** · back to [README](README.md)
 
 ---
 
@@ -137,6 +137,19 @@
 | **Glassify Disable Ads &amp; Analytics** | Stops Google Mobile Ads from initializing and loading ads, and stops Firebase Analytics and Crashlytics from collecting and uploading usage and crash data. SDKs not bundled in the app are skipped safely. |
 | **Glassify Reduce Tracking (manifest opt-outs)** | Adds Firebase Analytics and Crashlytics collection opt-outs and disables the analytics receiver and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 | **Glassify Unlock Pro** | Unlocks every Pro feature: app-wide Pro mode, all Pro widgets and the exclusive widgets. |
+
+---
+
+## Ground News (com.checkitt)
+
+**Supported versions:** `5.2.0`
+
+| Patch | Details |
+|---|---|
+| **Disable tracking** | Stops usage analytics and crash reporting. |
+| **Remove article ads** | Blocks advertising hosts in the in-app article browser. |
+| **Remove promotions** | Removes subscription promotions from the main screen. |
+| **Unlock premium** | Unlocks premium features. |
 
 ---
 

@@ -1,3 +1,9 @@
+## [1.18.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.17.0...v1.18.0) (2026-12-05)
+
+### ✨ New Features
+
+* add Ground News (5.2.0) premium, article ads, promotions and tracking patches ([e80c1a8](https://github.com/fyfixCOM/fyfix-patches/commit/e80c1a8b34121111cf9c55e710a82d59aca4ddbd))
+
 ## [1.17.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.16.0...v1.17.0) (2026-12-05)
 
 ### ✨ New Features

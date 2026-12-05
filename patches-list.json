@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.17.0",
+  "version": "1.18.0",
   "patches": [
     {
       "name": "Aloha Disable Tracking",
@@ -766,6 +766,40 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable tracking",
+      "description": "Stops usage analytics and crash reporting.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.0",
+              "versionCodes": {
+                "ARM64_V8A": 1232,
+                "ARMEABI_V7A": 1232,
+                "X86_64": 1232,
+                "X86": 1232
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -2279,6 +2313,74 @@
       "options": []
     },
     {
+      "name": "Remove article ads",
+      "description": "Blocks advertising hosts in the in-app article browser.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.0",
+              "versionCodes": {
+                "ARM64_V8A": 1232,
+                "ARMEABI_V7A": 1232,
+                "X86_64": 1232,
+                "X86": 1232
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove promotions",
+      "description": "Removes subscription promotions from the main screen.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.0",
+              "versionCodes": {
+                "ARM64_V8A": 1232,
+                "ARMEABI_V7A": 1232,
+                "X86_64": 1232,
+                "X86": 1232
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove telemetry",
       "description": "Blocks the usage report and the client log upload, so MovieBox stops sending playback, search and device reports to its statistics endpoints.",
       "default": true,
@@ -3147,6 +3249,40 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium features.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.2.0",
+              "versionCodes": {
+                "ARM64_V8A": 1232,
+                "ARMEABI_V7A": 1232,
+                "X86_64": 1232,
+                "X86": 1232
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
