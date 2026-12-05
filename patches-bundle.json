@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-05T06:44:34",
-  "description": "## [1.16.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.15.0...v1.16.0) (2026-12-05)\n\n### ✨ New Features\n\n* add DevCheck (6.68) unlock premium + hide menu items and Monet Launcher (1.1.1) unlock premium ([5222b19](https://github.com/fyfixCOM/fyfix-patches/commit/5222b19d24731625e1990c48e415c89ed6287ec9))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.16.0/patches-1.16.0.mpp",
+  "created_at": "2026-12-05T06:54:22",
+  "description": "## [1.17.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.16.0...v1.17.0) (2026-12-05)\n\n### ✨ New Features\n\n* add Aloha Browser patches (Adjust & Bugsnag tracking) ([fee328e](https://github.com/fyfixCOM/fyfix-patches/commit/fee328edd35da08a2e39fa1a28c17a85c0fa8583))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.17.0/patches-1.17.0.mpp",
   "signature_download_url": "",
-  "version": "1.16.0"
+  "version": "1.17.0"
 }
