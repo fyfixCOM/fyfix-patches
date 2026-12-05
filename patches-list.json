@@ -1,7 +1,75 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "patches": [
+    {
+      "name": "Aloha Disable Tracking",
+      "description": "Stops Adjust from initializing and tracking events, and stops Bugsnag from reporting crashes, errors, breadcrumbs and sessions. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aloha.browser",
+          "name": "Aloha Browser",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#1C1D26",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.14.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Aloha Reduce Tracking (manifest opt-outs)",
+      "description": "Disables the Bugsnag and Adjust init providers declared in the manifest so those SDKs never auto-start at process launch. Activities, services and receivers are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aloha.browser",
+          "name": "Aloha Browser",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#1C1D26",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "8.14.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Anti-delete messages",
       "description": "Prevents deleted messages from being removed locally.",

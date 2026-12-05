@@ -1,3 +1,9 @@
+## [1.17.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.16.0...v1.17.0) (2026-12-05)
+
+### ✨ New Features
+
+* add Aloha Browser patches (Adjust & Bugsnag tracking) ([fee328e](https://github.com/fyfixCOM/fyfix-patches/commit/fee328edd35da08a2e39fa1a28c17a85c0fa8583))
+
 ## [1.16.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.15.0...v1.16.0) (2026-12-05)
 
 ### ✨ New Features

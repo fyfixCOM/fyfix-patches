@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.16.0** (`main`) · **101 patches** across **41 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.17.0** (`main`) · **103 patches** across **42 apps** · back to [README](README.md)
 
 ---
 
@@ -21,6 +21,17 @@
 | Patch | Details |
 |---|---|
 | **Unlock Premium** | Unlocks all premium missions — Lights On, Step &amp; Walk Off, Push-Up, Squats, Jumping Jack, and Wake Up check. |
+
+---
+
+## Aloha Browser (com.aloha.browser)
+
+**Supported versions:** `8.14.1`
+
+| Patch | Details |
+|---|---|
+| **Aloha Disable Tracking** | Stops Adjust from initializing and tracking events, and stops Bugsnag from reporting crashes, errors, breadcrumbs and sessions. SDKs not bundled in the app are skipped safely. |
+| **Aloha Reduce Tracking (manifest opt-outs)** | Disables the Bugsnag and Adjust init providers declared in the manifest so those SDKs never auto-start at process launch. Activities, services and receivers are left untouched, so this patch cannot crash the app. |
 
 ---
 
