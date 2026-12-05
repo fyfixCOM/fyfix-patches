@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T19:06:21",
-  "description": "## [1.15.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.14.0...v1.15.0) (2026-12-04)\n\n### ✨ New Features\n\n* add KWGT (3.82b621115) Unlock Pro and ZArchiver Unlock themes (1.0.10) ([e63927d](https://github.com/fyfixCOM/fyfix-patches/commit/e63927dc95fd46b4b0c608ad67049d5799320f1d))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.15.0/patches-1.15.0.mpp",
+  "created_at": "2026-12-05T06:44:34",
+  "description": "## [1.16.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.15.0...v1.16.0) (2026-12-05)\n\n### ✨ New Features\n\n* add DevCheck (6.68) unlock premium + hide menu items and Monet Launcher (1.1.1) unlock premium ([5222b19](https://github.com/fyfixCOM/fyfix-patches/commit/5222b19d24731625e1990c48e415c89ed6287ec9))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.16.0/patches-1.16.0.mpp",
   "signature_download_url": "",
-  "version": "1.15.0"
+  "version": "1.16.0"
 }
