@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-05T06:54:22",
-  "description": "## [1.17.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.16.0...v1.17.0) (2026-12-05)\n\n### ✨ New Features\n\n* add Aloha Browser patches (Adjust & Bugsnag tracking) ([fee328e](https://github.com/fyfixCOM/fyfix-patches/commit/fee328edd35da08a2e39fa1a28c17a85c0fa8583))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.17.0/patches-1.17.0.mpp",
+  "created_at": "2026-12-05T09:45:04",
+  "description": "## [1.18.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.17.0...v1.18.0) (2026-12-05)\n\n### ✨ New Features\n\n* add Ground News (5.2.0) premium, article ads, promotions and tracking patches ([e80c1a8](https://github.com/fyfixCOM/fyfix-patches/commit/e80c1a8b34121111cf9c55e710a82d59aca4ddbd))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.18.0/patches-1.18.0.mpp",
   "signature_download_url": "",
-  "version": "1.17.0"
+  "version": "1.18.0"
 }
