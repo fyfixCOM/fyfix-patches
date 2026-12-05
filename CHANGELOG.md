@@ -1,3 +1,9 @@
+## [1.16.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.15.0...v1.16.0) (2026-12-05)
+
+### ✨ New Features
+
+* add DevCheck (6.68) unlock premium + hide menu items and Monet Launcher (1.1.1) unlock premium ([5222b19](https://github.com/fyfixCOM/fyfix-patches/commit/5222b19d24731625e1990c48e415c89ed6287ec9))
+
 ## [1.15.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.14.0...v1.15.0) (2026-12-04)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.15.0** (`main`) · **98 patches** across **39 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.16.0** (`main`) · **101 patches** across **41 apps** · back to [README](README.md)
 
 ---
 
@@ -53,6 +53,17 @@
 |---|---|
 | **Cricbuzz Disable Ads** | Removes all ads including banner, interstitial, video, and app open ads. |
 | **Cricbuzz Premium** | Unlocks premium features like live streaming and premium articles. |
+
+---
+
+## DevCheck (flar2.devcheck)
+
+**Supported versions:** `6.63` `6.68`
+
+| Patch | Details |
+|---|---|
+| **Hide menu items** | Hides Manage subscription, Share and About from the main menu. |
+| **Unlock premium** | Unlocks the Pro tools, tests, themes and colors. |
 
 ---
 
@@ -181,6 +192,16 @@
 | Patch | Details |
 |---|---|
 | **Mark Premium** | Unlocks premium features and removes ads. |
+
+---
+
+## Monet Launcher (com.klevico.monet)
+
+**Supported versions:** `1.1.1` `1.1.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks Monet Premium. |
 
 ---
 

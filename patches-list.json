@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "patches": [
     {
       "name": "Anti-delete messages",
@@ -1459,6 +1459,52 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide menu items",
+      "description": "Hides Manage subscription, Share and About from the main menu.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "flar2.devcheck",
+          "name": "DevCheck",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#1E88E5",
+          "signatures": [
+            "f816aa5ff72263d1a9a6afb81e4c25e72fbf9002444f80a6e043f080c7010990"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "6.63",
+              "versionCodes": {
+                "ARM64_V8A": 663,
+                "ARMEABI_V7A": 663,
+                "X86_64": 663,
+                "X86": 663
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            },
+            {
+              "version": "6.68",
+              "versionCodes": {
+                "ARM64_V8A": 668,
+                "ARMEABI_V7A": 668,
+                "X86_64": 668,
+                "X86": 668
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -2962,6 +3008,52 @@
     },
     {
       "name": "Unlock premium",
+      "description": "Unlocks the Pro tools, tests, themes and colors.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "flar2.devcheck",
+          "name": "DevCheck",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#1E88E5",
+          "signatures": [
+            "f816aa5ff72263d1a9a6afb81e4c25e72fbf9002444f80a6e043f080c7010990"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "6.63",
+              "versionCodes": {
+                "ARM64_V8A": 663,
+                "ARMEABI_V7A": 663,
+                "X86_64": 663,
+                "X86": 663
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            },
+            {
+              "version": "6.68",
+              "versionCodes": {
+                "ARM64_V8A": 668,
+                "ARMEABI_V7A": 668,
+                "X86_64": 668,
+                "X86": 668
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
       "description": "Unlocks slice view, colors, lighting, normals, measurements, printability analysis and transform, and removes ads.",
       "default": true,
       "category": null,
@@ -2987,6 +3079,52 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks Monet Premium.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.klevico.monet",
+          "name": "Monet Launcher",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#657085",
+          "signatures": [
+            "1b3d405d34ab4a1ba98c26ac0efdf7b79371724fa039c8614e162c402f984af1"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.1.1",
+              "versionCodes": {
+                "ARM64_V8A": 135,
+                "ARMEABI_V7A": 135,
+                "X86_64": 135,
+                "X86": 135
+              },
+              "isExperimental": false,
+              "minSdk": 26,
+              "description": null
+            },
+            {
+              "version": "1.1.2",
+              "versionCodes": {
+                "ARM64_V8A": 136,
+                "ARMEABI_V7A": 136,
+                "X86_64": 136,
+                "X86": 136
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             }
           ]
