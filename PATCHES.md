@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.28.0** (`main`) · **138 patches** across **52 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.29.0** (`main`) · **139 patches** across **52 apps** · back to [README](README.md)
 
 ---
 
@@ -584,6 +584,7 @@
 |---|---|
 | **GmsCore support** | Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed. |
 | **Unlock premium** | Unlocks premium features and removes ads. |
+| **X-plore Reduce Tracking (manifest opt-outs)** | Disables the Google Mobile Ads init provider, the Analytics for Firebase measurement receiver and the Data Transport upload scheduler, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 

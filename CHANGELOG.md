@@ -1,3 +1,9 @@
+## [1.29.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.28.0...v1.29.0) (2026-12-06)
+
+### ✨ New Features
+
+* add X-plore manifest tracking opt-outs ([7114512](https://github.com/fyfixCOM/fyfix-patches/commit/71145128c36e7ad57174393914c3252b498e65ec))
+
 ## [1.28.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.27.0...v1.28.0) (2026-12-06)
 
 ### ✨ New Features

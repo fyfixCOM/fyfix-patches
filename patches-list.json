@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.28.0",
+  "version": "1.29.0",
   "patches": [
     {
       "name": "8 Ball Pool Disable Ads",
@@ -4684,6 +4684,40 @@
               "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "X-plore Reduce Tracking (manifest opt-outs)",
+      "description": "Disables the Google Mobile Ads init provider, the Analytics for Firebase measurement receiver and the Data Transport upload scheduler, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.lonelycatgames.Xplore",
+          "name": "X-plore File Manager",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#FFDD00",
+          "signatures": [
+            "d46cd5fa44ae52141346da0e2c21d0cea7c6e0587b1ee5ad121d909031efec57"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.54.00",
+              "versionCodes": {
+                "ARM64_V8A": 45400,
+                "ARMEABI_V7A": 45400,
+                "X86_64": 45400,
+                "X86": 45400
+              },
+              "isExperimental": false,
+              "minSdk": 26,
               "description": null
             }
           ]
