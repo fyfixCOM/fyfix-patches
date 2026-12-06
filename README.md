@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.23.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.23.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**121 patches** across **48 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.24.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.24.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**123 patches** across **48 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 15 | [**Ground News**](PATCHES.md#ground-news-comcheckitt) | 4 | `5.2.0` | [`com.checkitt`](https://play.google.com/store/apps/details?id=com.checkitt) |
 | 16 | [**HabitKit**](PATCHES.md#habitkit-comroehlhabitkit) | 1 | `1.15.2` | [`com.roehl.habitkit`](https://play.google.com/store/apps/details?id=com.roehl.habitkit) |
 | 17 | [**JioHotstar**](PATCHES.md#jiohotstar-instartvhotstar) | 7 | `26.04.27.10` | [`in.startv.hotstar`](https://play.google.com/store/apps/details?id=in.startv.hotstar) |
-| 18 | [**KWGT**](PATCHES.md#kwgt-orgkustomwidget) | 1 | `3.82b621115` | [`org.kustom.widget`](https://play.google.com/store/apps/details?id=org.kustom.widget) |
+| 18 | [**KWGT**](PATCHES.md#kwgt-orgkustomwidget) | 3 | `3.82b621115` | [`org.kustom.widget`](https://play.google.com/store/apps/details?id=org.kustom.widget) |
 | 19 | [**Lumina Walls**](PATCHES.md#lumina-walls-comluminawallpapers) | 1 | `1.0.2.4`, `1.0.2.3` | [`com.lumina.wallpapers`](https://play.google.com/store/apps/details?id=com.lumina.wallpapers) |
 | 20 | [**MacroDroid**](PATCHES.md#macrodroid-comarlosoftmacrodroid) | 1 | `5.62.11` | [`com.arlosoft.macrodroid`](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid) |
 | 21 | [**Mark**](PATCHES.md#mark-commarkoness_app) | 1 | `6.6` | [`com.markOne.ss_app`](https://play.google.com/store/apps/details?id=com.markOne.ss_app) |

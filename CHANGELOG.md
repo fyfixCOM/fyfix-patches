@@ -1,3 +1,9 @@
+## [1.24.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.23.0...v1.24.0) (2026-12-06)
+
+### ✨ New Features
+
+* add KWGT patches (ad helper opt-outs, PairIP licence check, manifest tracking) ([537d2f1](https://github.com/fyfixCOM/fyfix-patches/commit/537d2f1d43dfca155d308a03adbfb7f1d2f96210))
+
 ## [1.23.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.22.0...v1.23.0) (2026-12-06)
 
 ### ✨ New Features

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.23.0** (`main`) · **121 patches** across **48 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.24.0** (`main`) · **123 patches** across **48 apps** · back to [README](README.md)
 
 ---
 
@@ -197,7 +197,9 @@
 
 | Patch | Details |
 |---|---|
-| **Unlock Pro** | Unlocks Pro features, including imported and third-party presets, and removes ads. |
+| **KWGT Disable Ads** | Stops KWGT's ad helper and the bundled Google Mobile Ads SDK from initializing and loading banner and native ads, so no ad request is made. Networks not bundled in the app are skipped safely. |
+| **KWGT License Check** | Stops KWGT from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check. |
+| **KWGT Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
