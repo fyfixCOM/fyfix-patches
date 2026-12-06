@@ -2723,6 +2723,17 @@ internal object AppCompatibilities {
         targets = listOf(AppTarget(version = "1.0.10", versionCode = 101035, minSdk = 14)),
     )
 
+    val ZEDGE = Compatibility(
+        name = "Zedge",
+        packageName = "net.zedge.android",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x6830D8,
+        signatures = setOf(
+            "6aca431c0dbb8384fb5e53dd9e078406feeb92b23c8fe09b21ff7f6802be12d7"
+        ),
+        targets = listOf(AppTarget(version = "9.46.1", versionCode = 94600100, minSdk = 29)),
+    )
+
     val USA_VPN = Compatibility(
         name = "USA VPN",
         packageName = "vpn.usa_tap2free",
