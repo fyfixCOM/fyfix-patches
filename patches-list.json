@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.27.0",
+  "version": "1.28.0",
   "patches": [
     {
       "name": "8 Ball Pool Disable Ads",
@@ -1694,6 +1694,170 @@
               },
               "isExperimental": false,
               "minSdk": 26,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Grindr Disable Ads",
+      "description": "Stops Grindr's bundled AppLovin MAX, Unity Ads, Vungle, Meta Audience Network, bidmachine, InMobi and Google Mobile Ads SDKs from initializing and loading ads, so banner, interstitial, rewarded, app-open and native ads stay dormant. Networks not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grindrapp.android",
+          "name": "Grindr",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#FFCC00",
+          "signatures": [
+            "6e21a5f966a7252628cd8f5982d93086a0fcf76c09edb9d7731964bb1c842897"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.25.0",
+              "versionCodes": {
+                "ARM64_V8A": 197500,
+                "ARMEABI_V7A": 197500,
+                "X86_64": 197500,
+                "X86": 197500
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Grindr Disable Tracking",
+      "description": "Stops AppsFlyer from reporting the install and its attribution. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grindrapp.android",
+          "name": "Grindr",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#FFCC00",
+          "signatures": [
+            "6e21a5f966a7252628cd8f5982d93086a0fcf76c09edb9d7731964bb1c842897"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.25.0",
+              "versionCodes": {
+                "ARM64_V8A": 197500,
+                "ARMEABI_V7A": 197500,
+                "X86_64": 197500,
+                "X86": 197500
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Grindr License Check",
+      "description": "Stops Grindr from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grindrapp.android",
+          "name": "Grindr",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#FFCC00",
+          "signatures": [
+            "6e21a5f966a7252628cd8f5982d93086a0fcf76c09edb9d7731964bb1c842897"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.25.0",
+              "versionCodes": {
+                "ARM64_V8A": 197500,
+                "ARMEABI_V7A": 197500,
+                "X86_64": 197500,
+                "X86": 197500
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Grindr Reduce Tracking (manifest opt-outs)",
+      "description": "Disables the Google Mobile Ads, AppLovin, Meta Audience Network, Facebook, bidmachine and Vungle init providers, the AppsFlyer install receiver and the Braze push receivers, removes the Unity Ads startup initializer, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.grindrapp.android",
+          "name": "Grindr",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": "#FFCC00",
+          "signatures": [
+            "6e21a5f966a7252628cd8f5982d93086a0fcf76c09edb9d7731964bb1c842897"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.25.0",
+              "versionCodes": {
+                "ARM64_V8A": 197500,
+                "ARMEABI_V7A": 197500,
+                "X86_64": 197500,
+                "X86": 197500
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
               "description": null
             }
           ]

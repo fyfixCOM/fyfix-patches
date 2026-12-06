@@ -1,3 +1,9 @@
+## [1.28.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.27.0...v1.28.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Grindr patches (ads, tracking, manifest opt-outs, license check) ([c35c34f](https://github.com/fyfixCOM/fyfix-patches/commit/c35c34f2b69ff2062903d3cd691dba5c58376326))
+
 ## [1.27.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.26.0...v1.27.0) (2026-12-06)
 
 ### ✨ New Features

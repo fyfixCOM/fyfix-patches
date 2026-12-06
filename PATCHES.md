@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.27.0** (`main`) · **134 patches** across **51 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.28.0** (`main`) · **138 patches** across **52 apps** · back to [README](README.md)
 
 ---
 
@@ -174,6 +174,19 @@
 | **Glassify Disable Ads &amp; Analytics** | Stops Google Mobile Ads from initializing and loading ads, and stops Firebase Analytics and Crashlytics from collecting and uploading usage and crash data. SDKs not bundled in the app are skipped safely. |
 | **Glassify Reduce Tracking (manifest opt-outs)** | Adds Firebase Analytics and Crashlytics collection opt-outs and disables the analytics receiver and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 | **Glassify Unlock Pro** | Unlocks every Pro feature: app-wide Pro mode, all Pro widgets and the exclusive widgets. |
+
+---
+
+## Grindr (com.grindrapp.android)
+
+**Supported versions:** `26.25.0`
+
+| Patch | Details |
+|---|---|
+| **Grindr Disable Ads** | Stops Grindr's bundled AppLovin MAX, Unity Ads, Vungle, Meta Audience Network, bidmachine, InMobi and Google Mobile Ads SDKs from initializing and loading ads, so banner, interstitial, rewarded, app-open and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **Grindr Disable Tracking** | Stops AppsFlyer from reporting the install and its attribution. SDKs not bundled in the app are skipped safely. |
+| **Grindr License Check** | Stops Grindr from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check. |
+| **Grindr Reduce Tracking (manifest opt-outs)** | Disables the Google Mobile Ads, AppLovin, Meta Audience Network, Facebook, bidmachine and Vungle init providers, the AppsFlyer install receiver and the Braze push receivers, removes the Unity Ads startup initializer, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
