@@ -2,6 +2,7 @@ package app.fyfix.patches.vphoneos.tracking
 
 import app.morphe.patcher.patch.resourcePatch
 import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS
+import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS_TITAN
 import org.w3c.dom.Element
 
 /**
@@ -49,7 +50,10 @@ val manifestTrackingPatch = resourcePatch(
         "patch cannot crash the app.",
     default = true,
 ) {
-    compatibleWith(COMPATIBILITY_VPHONEOS)
+    // Both the Play build and the "website version" share the same code namespace.
+    // The website build declares no Firebase/AdMob components, so the manifest
+    // opt-outs are simply a no-op there — they stay crash-safe.
+    compatibleWith(COMPATIBILITY_VPHONEOS, COMPATIBILITY_VPHONEOS_TITAN)
 
     execute {
         document("AndroidManifest.xml").use { document ->

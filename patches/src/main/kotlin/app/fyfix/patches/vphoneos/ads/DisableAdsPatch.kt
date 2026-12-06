@@ -3,6 +3,7 @@ package app.fyfix.patches.vphoneos.ads
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
 import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS
+import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS_TITAN
 
 /**
  * Neutralizes every ad surface VPhoneOS has.
@@ -23,7 +24,8 @@ val disableAdsPatch = bytecodePatch(
         "not bundled in the app are skipped safely.",
     default = true,
 ) {
-    compatibleWith(COMPATIBILITY_VPHONEOS)
+    // Both the Play build and the "website version" share the same code namespace.
+    compatibleWith(COMPATIBILITY_VPHONEOS, COMPATIBILITY_VPHONEOS_TITAN)
 
     execute {
         val voidEntrypoints = mapOf(

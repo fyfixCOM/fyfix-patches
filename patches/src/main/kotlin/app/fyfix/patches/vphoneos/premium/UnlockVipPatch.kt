@@ -4,6 +4,7 @@ import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.util.returnEarly
 import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS
+import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS_TITAN
 
 /**
  * `Lcom/vphonegaga/titan/user/User;->isVip()Z` — the single client-side VIP gate.
@@ -30,7 +31,8 @@ val unlockVipPatch = bytecodePatch(
         "features, so the client treats the account as a VIP.",
     default = true,
 ) {
-    compatibleWith(COMPATIBILITY_VPHONEOS)
+    // Both the Play build and the "website version" share the same code namespace.
+    compatibleWith(COMPATIBILITY_VPHONEOS, COMPATIBILITY_VPHONEOS_TITAN)
 
     execute {
         IsVipFingerprint.method.returnEarly(true)
