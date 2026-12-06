@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.25.0** (`main`) · **126 patches** across **49 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.26.0** (`main`) · **130 patches** across **50 apps** · back to [README](README.md)
 
 ---
 
@@ -55,6 +55,19 @@
 |---|---|
 | **Hide membership upselling** | Hides the membership promotion on the Home screen and the free trial bottom sheet. |
 | **Open Library on launch** | Opens the Library tab instead of Home on launch. Applies only while signed in. |
+
+---
+
+## BitLife (com.candywriter.bitlife)
+
+**Supported versions:** `3.28.0`
+
+| Patch | Details |
+|---|---|
+| **BitLife Disable Ads** | Stops BitLife's bundled AppLovin MAX, ironSource LevelPlay, Unity Ads, Google Mobile Ads, Meta Audience Network, Chartboost, InMobi, Vungle, Bigo and bidmachine SDKs from initializing and loading ads, so banner, interstitial, rewarded and app-open ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **BitLife Disable Tracking** | Stops Flurry from opening a session and logging events, and stops AppsFlyer from reporting the install and its attribution. SDKs not bundled in the app are skipped safely. |
+| **BitLife License Check** | Stops BitLife from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check. |
+| **BitLife Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the ad SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 

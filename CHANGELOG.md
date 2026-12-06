@@ -1,3 +1,9 @@
+## [1.26.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.25.0...v1.26.0) (2026-12-06)
+
+### ✨ New Features
+
+* add BitLife patches (mediation/ad SDK opt-outs, PairIP licence check, tracking) ([e53e074](https://github.com/fyfixCOM/fyfix-patches/commit/e53e074ee670beb5e69184f3d31ad395e18721cd))
+
 ## [1.25.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.24.0...v1.25.0) (2026-12-06)
 
 ### ✨ New Features

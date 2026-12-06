@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.25.0",
+  "version": "1.26.0",
   "patches": [
     {
       "name": "8 Ball Pool Disable Ads",
@@ -355,6 +355,162 @@
               "version": "1.0.10",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "BitLife Disable Ads",
+      "description": "Stops BitLife's bundled AppLovin MAX, ironSource LevelPlay, Unity Ads, Google Mobile Ads, Meta Audience Network, Chartboost, InMobi, Vungle, Bigo and bidmachine SDKs from initializing and loading ads, so banner, interstitial, rewarded and app-open ads stay dormant. Networks not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.candywriter.bitlife",
+          "name": "BitLife",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#E03000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.28.0",
+              "versionCodes": {
+                "ARM64_V8A": 1082,
+                "ARMEABI_V7A": 1082,
+                "X86_64": 1082,
+                "X86": 1082
+              },
+              "isExperimental": false,
+              "minSdk": 25,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "BitLife Disable Tracking",
+      "description": "Stops Flurry from opening a session and logging events, and stops AppsFlyer from reporting the install and its attribution. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.candywriter.bitlife",
+          "name": "BitLife",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#E03000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.28.0",
+              "versionCodes": {
+                "ARM64_V8A": 1082,
+                "ARMEABI_V7A": 1082,
+                "X86_64": 1082,
+                "X86": 1082
+              },
+              "isExperimental": false,
+              "minSdk": 25,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "BitLife License Check",
+      "description": "Stops BitLife from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.candywriter.bitlife",
+          "name": "BitLife",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#E03000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.28.0",
+              "versionCodes": {
+                "ARM64_V8A": 1082,
+                "ARMEABI_V7A": 1082,
+                "X86_64": 1082,
+                "X86": 1082
+              },
+              "isExperimental": false,
+              "minSdk": 25,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "BitLife Reduce Tracking (manifest opt-outs)",
+      "description": "Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the ad SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.candywriter.bitlife",
+          "name": "BitLife",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#E03000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.28.0",
+              "versionCodes": {
+                "ARM64_V8A": 1082,
+                "ARMEABI_V7A": 1082,
+                "X86_64": 1082,
+                "X86": 1082
+              },
+              "isExperimental": false,
+              "minSdk": 25,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }
