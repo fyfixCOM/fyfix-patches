@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.29.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.29.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**139 patches** across **52 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.30.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.30.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**142 patches** across **53 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -84,11 +84,12 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 45 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
 | 46 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
 | 47 | [**VPhoneOS**](PATCHES.md#vphoneos-comyoyosnakerush) | 3 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 48 | [**VPNify**](PATCHES.md#vpnify-comvpnfreehotspotsecurevpnify) | 2 | `2.3.0` | [`com.vpn.free.hotspot.secure.vpnify`](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) |
-| 49 | [**Wattpad**](PATCHES.md#wattpad-wpwattpad) | 3 | `11.43.4`, `11.44.0` | [`wp.wattpad`](https://play.google.com/store/apps/details?id=wp.wattpad) |
-| 50 | [**X-plore File Manager**](PATCHES.md#x-plore-file-manager-comlonelycatgamesxplore) | 3 | `4.54.00` | [`com.lonelycatgames.Xplore`](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) |
-| 51 | [**ZArchiver**](PATCHES.md#zarchiver-ruzdevszarchiver) | 2 | `1.0.10` | [`ru.zdevs.zarchiver`](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
-| 52 | [**Zedge**](PATCHES.md#zedge-netzedgeandroid) | 3 | `9.46.1` | [`net.zedge.android`](https://play.google.com/store/apps/details?id=net.zedge.android) |
+| 48 | [**VPhoneOS (website version)**](PATCHES.md#vphoneos-website-version-comvphoneostitan) | 3 | `5.2.6` | [`com.vphoneos.titan`](https://play.google.com/store/apps/details?id=com.vphoneos.titan) |
+| 49 | [**VPNify**](PATCHES.md#vpnify-comvpnfreehotspotsecurevpnify) | 2 | `2.3.0` | [`com.vpn.free.hotspot.secure.vpnify`](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) |
+| 50 | [**Wattpad**](PATCHES.md#wattpad-wpwattpad) | 3 | `11.43.4`, `11.44.0` | [`wp.wattpad`](https://play.google.com/store/apps/details?id=wp.wattpad) |
+| 51 | [**X-plore File Manager**](PATCHES.md#x-plore-file-manager-comlonelycatgamesxplore) | 3 | `4.54.00` | [`com.lonelycatgames.Xplore`](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) |
+| 52 | [**ZArchiver**](PATCHES.md#zarchiver-ruzdevszarchiver) | 2 | `1.0.10` | [`ru.zdevs.zarchiver`](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
+| 53 | [**Zedge**](PATCHES.md#zedge-netzedgeandroid) | 3 | `9.46.1` | [`net.zedge.android`](https://play.google.com/store/apps/details?id=net.zedge.android) |
 <!-- PATCHES_END -->
 
 ## 🙏 Credits

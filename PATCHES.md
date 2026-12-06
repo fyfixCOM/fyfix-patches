@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.29.0** (`main`) · **139 patches** across **52 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.30.0** (`main`) · **142 patches** across **53 apps** · back to [README](README.md)
 
 ---
 
@@ -544,6 +544,18 @@
 ## VPhoneOS (com.yoyo.snake.rush)
 
 **Supported versions:** `5.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock VPhoneOS VIP** | Unlocks the VIP state the app checks before loading ads, starting extra instances and enabling the accelerated personal-centre features, so the client treats the account as a VIP. |
+| **VPhoneOS Disable Ads** | Stops the app's ad helpers and the bundled Google Mobile Ads / AppLovin MAX SDKs from initializing and loading ads, so banner, interstitial, splash, rewarded and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
+
+---
+
+## VPhoneOS (website version) (com.vphoneos.titan)
+
+**Supported versions:** `5.2.6`
 
 | Patch | Details |
 |---|---|

@@ -1,3 +1,9 @@
+## [1.30.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.29.0...v1.30.0) (2026-12-06)
+
+### ✨ New Features
+
+* support the VPhoneOS website build (com.vphoneos.titan) ([77598eb](https://github.com/fyfixCOM/fyfix-patches/commit/77598eb9746ed4d45bd341316cfd57201ef2ff83)), closes [#1](https://github.com/fyfixCOM/fyfix-patches/issues/1)
+
 ## [1.29.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.28.0...v1.29.0) (2026-12-06)
 
 ### ✨ New Features
