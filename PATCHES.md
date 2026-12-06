@@ -1,6 +1,18 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.24.0** (`main`) · **123 patches** across **48 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.25.0** (`main`) · **126 patches** across **49 apps** · back to [README](README.md)
+
+---
+
+## 8 Ball Pool (com.miniclip.eightballpool)
+
+**Supported versions:** `56.36.1`
+
+| Patch | Details |
+|---|---|
+| **8 Ball Pool Disable Ads** | Stops 8 Ball Pool's mediation facade and the bundled AppLovin MAX, Unity Ads, Vungle, Meta Audience Network, Bigo and Google Mobile Ads SDKs from initializing and loading ads, so banner, interstitial, rewarded, app-open and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **8 Ball Pool Disable Attribution** | Stops AppsFlyer from reporting the install and its attribution, so the app cannot attribute the install to an ad network. |
+| **8 Ball Pool Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receivers and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
