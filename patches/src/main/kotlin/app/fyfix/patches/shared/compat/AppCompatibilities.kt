@@ -343,6 +343,17 @@ internal object AppCompatibilities {
         ),
     )
 
+    val BIT_LIFE = Compatibility(
+        name = "BitLife",
+        packageName = "com.candywriter.bitlife",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0xE03000,
+        signatures = setOf(
+            "d771adcfe5d4d1de73c1e79eaff3756a83c13bcf6dbc0dd3e199dd8f29972318",
+        ),
+        targets = listOf(AppTarget(version = "3.28.0", versionCode = 1082, minSdk = 25)),
+    )
+
     val BLOSSOM_BLAST_SAGA = Compatibility(
         name = "Blossom Blast Saga",
         packageName = "com.king.blossomblast",

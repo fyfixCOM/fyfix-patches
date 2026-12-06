@@ -22,6 +22,7 @@ val removePairipProtectionPatch: Patch = patch {
         AppCompatibilities.BEHISABI,
         AppCompatibilities.BIOBIRD,
         AppCompatibilities.BITTORRENT,
+        AppCompatibilities.BIT_LIFE,
         AppCompatibilities.BLOCKIT,
         AppCompatibilities.BLURWALL,
         AppCompatibilities.CATZY,
