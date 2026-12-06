@@ -2797,4 +2797,15 @@ internal object AppCompatibilities {
         signatures = setOf("1e101132b6b3882107bfe0c58477162afb87ea0c60553a4daabb29720c2377b0"),
         targets = listOf(AppTarget(version = "3.1", versionCode = 623, minSdk = 28)),
     )
+
+    val VPHONEOS = Compatibility(
+        name = "VPhoneOS",
+        packageName = "com.yoyo.snake.rush",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x3858F8,
+        signatures = setOf(
+            "c2dbead902af0eefa91c866351b01583fab37fb8b7a16f7704118f4982501830",
+        ),
+        targets = listOf(AppTarget(version = "5.3.2", versionCode = 7187, minSdk = 23)),
+    )
 }
