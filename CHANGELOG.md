@@ -1,3 +1,9 @@
+## [1.20.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.19.0...v1.20.0) (2026-12-06)
+
+### ✨ New Features
+
+* add X-plore File Manager (4.54.00) unlock premium ([5dc6851](https://github.com/fyfixCOM/fyfix-patches/commit/5dc6851ffca2b42086389ba14ceea9018463244a))
+
 ## [1.19.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.18.0...v1.19.0) (2026-12-05)
 
 ### ✨ New Features

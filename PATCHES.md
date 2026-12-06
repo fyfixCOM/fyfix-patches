@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.19.0** (`main`) · **111 patches** across **44 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.20.0** (`main`) · **112 patches** across **45 apps** · back to [README](README.md)
 
 ---
 
@@ -497,6 +497,16 @@
 |---|---|
 | **Disable rating prompt** | Stops the Google Play rating prompt from appearing. |
 | **Unlock premium** | Unlocks premium, removes ads and the free session time limit. |
+
+---
+
+## X-plore File Manager (com.lonelycatgames.Xplore)
+
+**Supported versions:** `4.54.00`
+
+| Patch | Details |
+|---|---|
+| **Unlock premium** | Unlocks premium features and removes ads. |
 
 ---
 
