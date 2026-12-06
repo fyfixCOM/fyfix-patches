@@ -916,6 +916,20 @@ internal object AppCompatibilities {
         ),
     )
 
+    val GRINDR = Compatibility(
+        name = "Grindr",
+        packageName = "com.grindrapp.android",
+        apkFileType = ApkFileType.XAPK_REQUIRED,
+        appIconColor = 0xFFCC00,
+        signatures = setOf(
+            "6e21a5f966a7252628cd8f5982d93086a0fcf76c09edb9d7731964bb1c842897",
+        ),
+        targets = listOf(
+            AppTarget(version = "26.25.0", versionCode = 197500, minSdk = 32),
+            AppTarget(version = null, isExperimental = true),
+        ),
+    )
+
     val HABITIFY = Compatibility(
         name = "Habitify",
         packageName = "co.unstatic.habitify",
