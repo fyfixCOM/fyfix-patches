@@ -1,3 +1,9 @@
+## [1.23.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.22.0...v1.23.0) (2026-12-06)
+
+### ✨ New Features
+
+* add VPhoneOS patches (VIP unlock, ad helper opt-outs, manifest tracking) ([c367de4](https://github.com/fyfixCOM/fyfix-patches/commit/c367de40036aea61e05690974403718ce5a7ee5c))
+
 ## [1.22.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.21.0...v1.22.0) (2026-12-06)
 
 ### ✨ New Features

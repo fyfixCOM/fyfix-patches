@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.22.0** (`main`) · **118 patches** across **47 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.23.0** (`main`) · **121 patches** across **48 apps** · back to [README](README.md)
 
 ---
 
@@ -498,6 +498,18 @@
 | **TuneIn Disable Ads** | Stops every bundled ad SDK from initializing, so banner, interstitial, rewarded, audio and app-open ads stay dormant. SDKs not bundled in the app are skipped safely. |
 | **TuneIn Disable Analytics &amp; Crash Reporting** | Stops Comscore, Firebase Analytics and Amazon APS metrics from collecting and uploading usage events, and blocks Bugsnag crash and breadcrumb delivery, so telemetry stays on the device. |
 | **TuneIn Reduce Tracking (manifest opt-outs)** | Adds Firebase analytics collection opt-outs and disables the tracking receivers and ad/analytics SDK init providers declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
+
+---
+
+## VPhoneOS (com.yoyo.snake.rush)
+
+**Supported versions:** `5.3.2`
+
+| Patch | Details |
+|---|---|
+| **Unlock VPhoneOS VIP** | Unlocks the VIP state the app checks before loading ads, starting extra instances and enabling the accelerated personal-centre features, so the client treats the account as a VIP. |
+| **VPhoneOS Disable Ads** | Stops the app's ad helpers and the bundled Google Mobile Ads / AppLovin MAX SDKs from initializing and loading ads, so banner, interstitial, splash, rewarded and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
