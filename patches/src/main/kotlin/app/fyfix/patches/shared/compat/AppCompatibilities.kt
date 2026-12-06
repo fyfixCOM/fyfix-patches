@@ -1132,8 +1132,8 @@ internal object AppCompatibilities {
     val KWGT = Compatibility(
         name = "KWGT",
         packageName = "org.kustom.widget",
-        apkFileType = ApkFileType.APKS_REQUIRED,
-        appIconColor = 0x5087BC,
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x4080C0,
         signatures = setOf(
             "62beafc9b4eb12ac6b242b0420f11b4b3c3f7dd3c0eb732e5d791a66776cc274",
         ),
