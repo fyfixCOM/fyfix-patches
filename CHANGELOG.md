@@ -1,3 +1,9 @@
+## [1.27.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.26.0...v1.27.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Wattpad patches (ads, premium, GmsCore support) and X-plore GmsCore support ([49f74bd](https://github.com/fyfixCOM/fyfix-patches/commit/49f74bdce4a7d19a9892316fac418b44d236b216))
+
 ## [1.26.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.25.0...v1.26.0) (2026-12-06)
 
 ### ✨ New Features

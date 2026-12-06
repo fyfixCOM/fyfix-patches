@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.26.0** (`main`) · **130 patches** across **50 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.27.0** (`main`) · **134 patches** across **51 apps** · back to [README](README.md)
 
 ---
 
@@ -551,12 +551,25 @@
 
 ---
 
+## Wattpad (wp.wattpad)
+
+**Supported versions:** `11.43.4` `11.44.0`
+
+| Patch | Details |
+|---|---|
+| **GmsCore support** | Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed. |
+| **Hide ads** | Hides ads in the library, story pages, reader and comments. Rewarded videos for coins still play. |
+| **Unlock premium** | Unlocks Premium+ with unlimited offline stories, reading themes and no interstitials in the reader. Paid stories still cost coins. |
+
+---
+
 ## X-plore File Manager (com.lonelycatgames.Xplore)
 
 **Supported versions:** `4.54.00`
 
 | Patch | Details |
 |---|---|
+| **GmsCore support** | Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed. |
 | **Unlock premium** | Unlocks premium features and removes ads. |
 
 ---
