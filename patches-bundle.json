@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-06T15:07:10",
-  "description": "## [1.27.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.26.0...v1.27.0) (2026-12-06)\n\n### ✨ New Features\n\n* add Wattpad patches (ads, premium, GmsCore support) and X-plore GmsCore support ([49f74bd](https://github.com/fyfixCOM/fyfix-patches/commit/49f74bdce4a7d19a9892316fac418b44d236b216))",
-  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.27.0/patches-1.27.0.mpp",
+  "created_at": "2026-12-06T16:50:01",
+  "description": "## [1.28.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.27.0...v1.28.0) (2026-12-06)\n\n### ✨ New Features\n\n* add Grindr patches (ads, tracking, manifest opt-outs, license check) ([c35c34f](https://github.com/fyfixCOM/fyfix-patches/commit/c35c34f2b69ff2062903d3cd691dba5c58376326))",
+  "download_url": "https://github.com/fyfixCOM/fyfix-patches/releases/download/v1.28.0/patches-1.28.0.mpp",
   "signature_download_url": "",
-  "version": "1.27.0"
+  "version": "1.28.0"
 }
