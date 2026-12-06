@@ -4,6 +4,12 @@
 
 * add 8 Ball Pool patches (mediation/ad SDK opt-outs, attribution, manifest tracking) ([6d66944](https://github.com/fyfixCOM/fyfix-patches/commit/6d66944714980e2c65c46c50ed92f203561fbf5a))
 
+## [1.25.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.24.0...v1.25.0) (2026-12-06)
+
+### ✨ New Features
+
+* add 8 Ball Pool patches (mediation/ad SDK opt-outs, attribution, manifest tracking) ([6d66944](https://github.com/fyfixCOM/fyfix-patches/commit/6d66944714980e2c65c46c50ed92f203561fbf5a))
+
 ## [1.24.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.23.0...v1.24.0) (2026-12-06)
 
 ### ✨ New Features
