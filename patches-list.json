@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "patches": [
     {
       "name": "Aloha Disable Tracking",
@@ -3713,6 +3713,129 @@
               "version": "1.0.10",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Zedge Disable Ads",
+      "description": "Stops Google Mobile Ads, AppLovin MAX, Unity Ads and CloudX from initializing and loading ads, so banner, interstitial, rewarded, native and app-open ads stay dormant. SDKs not bundled in the app are skipped safely.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.zedge.android",
+          "name": "Zedge",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#6830D8",
+          "signatures": [
+            "6aca431c0dbb8384fb5e53dd9e078406feeb92b23c8fe09b21ff7f6802be12d7"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "9.46.1",
+              "versionCodes": {
+                "ARM64_V8A": 94600100,
+                "ARMEABI_V7A": 94600100,
+                "X86_64": 94600100,
+                "X86": 94600100
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Zedge License Check",
+      "description": "Stops Zedge from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.zedge.android",
+          "name": "Zedge",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#6830D8",
+          "signatures": [
+            "6aca431c0dbb8384fb5e53dd9e078406feeb92b23c8fe09b21ff7f6802be12d7"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "9.46.1",
+              "versionCodes": {
+                "ARM64_V8A": 94600100,
+                "ARMEABI_V7A": 94600100,
+                "X86_64": 94600100,
+                "X86": 94600100
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Zedge Reduce Tracking (manifest opt-outs)",
+      "description": "Disables the Google Mobile Ads and BidMachine init providers and the adjoe tracking receivers, removes the Unity Ads, CloudX and adjoe startup initializers, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "net.zedge.android",
+          "name": "Zedge",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#6830D8",
+          "signatures": [
+            "6aca431c0dbb8384fb5e53dd9e078406feeb92b23c8fe09b21ff7f6802be12d7"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "9.46.1",
+              "versionCodes": {
+                "ARM64_V8A": 94600100,
+                "ARMEABI_V7A": 94600100,
+                "X86_64": 94600100,
+                "X86": 94600100
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }

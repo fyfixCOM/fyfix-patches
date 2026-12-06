@@ -1,3 +1,9 @@
+## [1.21.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.20.0...v1.21.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Zedge patches (license check, ad SDK opt-outs, tracking) ([94ffa18](https://github.com/fyfixCOM/fyfix-patches/commit/94ffa18f7febb33e32468dc1036d1db9b102a8c9))
+
 ## [1.20.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.19.0...v1.20.0) (2026-12-06)
 
 ### ✨ New Features

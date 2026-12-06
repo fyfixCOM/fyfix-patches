@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.20.0** (`main`) · **112 patches** across **45 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.21.0** (`main`) · **115 patches** across **46 apps** · back to [README](README.md)
 
 ---
 
@@ -518,5 +518,17 @@
 |---|---|
 | **Archive image thumbnails** | Enables the option to show image thumbnails inside archives. |
 | **Unlock themes** | Enables six color themes in settings. |
+
+---
+
+## Zedge (net.zedge.android)
+
+**Supported versions:** `9.46.1`
+
+| Patch | Details |
+|---|---|
+| **Zedge Disable Ads** | Stops Google Mobile Ads, AppLovin MAX, Unity Ads and CloudX from initializing and loading ads, so banner, interstitial, rewarded, native and app-open ads stay dormant. SDKs not bundled in the app are skipped safely. |
+| **Zedge License Check** | Stops Zedge from contacting Google's licensing service at start-up, so the patched app cannot be blocked or killed by the PairIP licence check. |
+| **Zedge Reduce Tracking (manifest opt-outs)** | Disables the Google Mobile Ads and BidMachine init providers and the adjoe tracking receivers, removes the Unity Ads, CloudX and adjoe startup initializers, and adds the Firebase Analytics / Crashlytics collection opt-outs. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---

@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.20.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.20.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**112 patches** across **45 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.21.0](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.21.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**115 patches** across **46 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -82,6 +82,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 43 | [**VPNify**](PATCHES.md#vpnify-comvpnfreehotspotsecurevpnify) | 2 | `2.3.0` | [`com.vpn.free.hotspot.secure.vpnify`](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) |
 | 44 | [**X-plore File Manager**](PATCHES.md#x-plore-file-manager-comlonelycatgamesxplore) | 1 | `4.54.00` | [`com.lonelycatgames.Xplore`](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) |
 | 45 | [**ZArchiver**](PATCHES.md#zarchiver-ruzdevszarchiver) | 2 | `1.0.10` | [`ru.zdevs.zarchiver`](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
+| 46 | [**Zedge**](PATCHES.md#zedge-netzedgeandroid) | 3 | `9.46.1` | [`net.zedge.android`](https://play.google.com/store/apps/details?id=net.zedge.android) |
 <!-- PATCHES_END -->
 
 ## 🙏 Credits
