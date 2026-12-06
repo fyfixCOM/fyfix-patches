@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.21.0** (`main`) · **115 patches** across **46 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.22.0** (`main`) · **118 patches** across **47 apps** · back to [README](README.md)
 
 ---
 
@@ -43,6 +43,18 @@
 |---|---|
 | **Hide membership upselling** | Hides the membership promotion on the Home screen and the free trial bottom sheet. |
 | **Open Library on launch** | Opens the Library tab instead of Home on launch. Applies only while signed in. |
+
+---
+
+## Clone App (com.pengyou.cloneapp)
+
+**Supported versions:** `4.2.3` `4.2.5` `4.2.6`
+
+| Patch | Details |
+|---|---|
+| **Disable tracking** | Stops sending usage events, the cloned app list and the private browser's search and download history to the developer, and disables Firebase Analytics. |
+| **Fix Manage Google account** | Opens the Google Account settings from Manage Google account. |
+| **Unlock premium** | Unlocks VIP: multiple copies of each app, batch cloning, bubble mode, custom themes and no ads. Removes the 50% off offer and the Free VIP, Renew VIP and Get F-Code entries. |
 
 ---
 

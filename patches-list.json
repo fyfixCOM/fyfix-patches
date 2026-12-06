@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "patches": [
     {
       "name": "Aloha Disable Tracking",
@@ -775,6 +775,64 @@
     },
     {
       "name": "Disable tracking",
+      "description": "Stops sending usage events, the cloned app list and the private browser's search and download history to the developer, and disables Firebase Analytics.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.pengyou.cloneapp",
+          "name": "Clone App",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#508CEC",
+          "signatures": [
+            "828b91795e6ef35a08c2fafe039bec74beffa824bf063167bc30257b14c81127"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.2.3",
+              "versionCodes": {
+                "ARM64_V8A": 838,
+                "ARMEABI_V7A": 838,
+                "X86_64": 838,
+                "X86": 838
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            },
+            {
+              "version": "4.2.5",
+              "versionCodes": {
+                "ARM64_V8A": 841,
+                "ARMEABI_V7A": 841,
+                "X86_64": 841,
+                "X86": 841
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": "4.2.6",
+              "versionCodes": {
+                "ARM64_V8A": 847,
+                "ARMEABI_V7A": 847,
+                "X86_64": 847,
+                "X86": 847
+              },
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable tracking",
       "description": "Stops usage analytics and crash reporting.",
       "default": true,
       "category": null,
@@ -1069,6 +1127,64 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Fix Manage Google account",
+      "description": "Opens the Google Account settings from Manage Google account.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.pengyou.cloneapp",
+          "name": "Clone App",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#508CEC",
+          "signatures": [
+            "828b91795e6ef35a08c2fafe039bec74beffa824bf063167bc30257b14c81127"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.2.3",
+              "versionCodes": {
+                "ARM64_V8A": 838,
+                "ARMEABI_V7A": 838,
+                "X86_64": 838,
+                "X86": 838
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            },
+            {
+              "version": "4.2.5",
+              "versionCodes": {
+                "ARM64_V8A": 841,
+                "ARMEABI_V7A": 841,
+                "X86_64": 841,
+                "X86": 841
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": "4.2.6",
+              "versionCodes": {
+                "ARM64_V8A": 847,
+                "ARMEABI_V7A": 847,
+                "X86_64": 847,
+                "X86": 847
+              },
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -3325,6 +3441,64 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks VIP: multiple copies of each app, batch cloning, bubble mode, custom themes and no ads. Removes the 50% off offer and the Free VIP, Renew VIP and Get F-Code entries.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.pengyou.cloneapp",
+          "name": "Clone App",
+          "description": null,
+          "apkFileType": "APKS_REQUIRED",
+          "appIconColor": "#508CEC",
+          "signatures": [
+            "828b91795e6ef35a08c2fafe039bec74beffa824bf063167bc30257b14c81127"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "4.2.3",
+              "versionCodes": {
+                "ARM64_V8A": 838,
+                "ARMEABI_V7A": 838,
+                "X86_64": 838,
+                "X86": 838
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            },
+            {
+              "version": "4.2.5",
+              "versionCodes": {
+                "ARM64_V8A": 841,
+                "ARMEABI_V7A": 841,
+                "X86_64": 841,
+                "X86": 841
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            },
+            {
+              "version": "4.2.6",
+              "versionCodes": {
+                "ARM64_V8A": 847,
+                "ARMEABI_V7A": 847,
+                "X86_64": 847,
+                "X86": 847
+              },
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]

@@ -1,3 +1,9 @@
+## [1.22.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.21.0...v1.22.0) (2026-12-06)
+
+### ✨ New Features
+
+* add Clone App (4.2.6) premium, tracking and Google account patches ([35d4677](https://github.com/fyfixCOM/fyfix-patches/commit/35d4677b7470f1b592b51589538319ee48ee71b3))
+
 ## [1.21.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.20.0...v1.21.0) (2026-12-06)
 
 ### ✨ New Features
