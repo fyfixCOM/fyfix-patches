@@ -11,12 +11,12 @@ import app.fyfix.patches.vphoneos.shared.Constants.COMPATIBILITY_VPHONEOS_TITAN
  * find unmodified: the entry name (XOR-0x86), its uncompressed size and its CRC-32.
  *
  * ```text
- *   META-INF/*.RSA   size 0x001300c9  crc 0x00000000   <- excluded: CRC 0 means "not checked"
+ *   META-INF/any.RSA   size 0x001300c9  crc 0x00000000   <- excluded: CRC 0 = "not checked"
  *   classes.dex      size 9147748     crc 0xe83223d2
  *   classes2.dex     size  576056     crc 0xf222fc51
  *   ...                                               <- records 0x110 bytes apart
  *   classes8.dex     size  943900     crc 0x41a5e7ca
- *   META-INF/*.SF    size 0           crc 0x00000000   <- excluded
+ *   META-INF/any.SF    size 0           crc 0x00000000   <- excluded
  * ```
  *
  * The names are stored XOR-0x86, which is why `strings` does not show them; the numbers are
