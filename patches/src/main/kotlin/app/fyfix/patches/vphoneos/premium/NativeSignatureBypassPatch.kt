@@ -96,10 +96,11 @@ private const val LENGTH_WINDOW = 0x14
  * literal `adrp`/`add` pair, so it is left as-is; it only runs on 32-bit hosts, which is not
  * the arm64 hardware the reports come from.
  *
- * **This is only half of the gate.** The start-up check also hashes the `classes*.dex`
- * entries against a table the `libuserkernel*` libraries pin, which any bytecode patch
- * invalidates. [dexIntegrityPatch] clears that table, and both patches together are what make
- * `code: 51` disappear on a patched build.
+ * **A second table exists, and was not enough on its own.** The `libuserkernel*` libraries also
+ * pin the size and CRC-32 of every `classes*.dex` entry, and the recompiled, re-signed APK no
+ * longer matches any of them; [dexIntegrityPatch] neutralises that table. On the 5.2.6 report in
+ * fyfixCOM/fyfix-patches issue #1, clearing only the CRC left `code: 51` in place, so this patch
+ * alone is known *not* to be the whole gate.
  */
 @Suppress("unused")
 val nativeSignatureBypassPatch = resourcePatch(
