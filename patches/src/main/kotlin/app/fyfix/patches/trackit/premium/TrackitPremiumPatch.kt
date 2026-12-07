@@ -14,7 +14,7 @@ val trackitPremiumPatch = bytecodePatch(
     description = "Unlocks premium features."
 ) {
     compatibleWith(COMPATIBILITY_TRACKIT)
-    extendWith("extensions/extension.mpp")
+    extendWith("extensions/extension.mpe")
 
     execute {
         // For expired entitlements — force isActive() to return true

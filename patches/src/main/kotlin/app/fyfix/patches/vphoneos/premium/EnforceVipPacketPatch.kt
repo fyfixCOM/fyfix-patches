@@ -86,7 +86,7 @@ val enforceVipPacketPatch = bytecodePatch(
 ) {
     compatibleWith(COMPATIBILITY_VPHONEOS, COMPATIBILITY_VPHONEOS_TITAN)
     // Carries the runtime helper invoked below.
-    extendWith("extensions/extension.mpp")
+    extendWith("extensions/extension.mpe")
 
     dependsOn(unlockVipPatch, nativeSignatureBypassPatch)
 

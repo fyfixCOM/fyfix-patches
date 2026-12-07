@@ -20,7 +20,7 @@ val restorePushPatch = bytecodePatch(
     description = "Spoofs the original signing certificate so Firebase Cloud Messaging accepts the re-signed app and background notifications keep working."
 ) {
     compatibleWith(COMPATIBILITY_PLUS_MESSENGER)
-    extendWith("extensions/extension.mpp")
+    extendWith("extensions/extension.mpe")
 
     execute {
         ApplicationAttachBaseContextFingerprint.method.addInstructions(0, """

@@ -16,7 +16,7 @@ val habitKitPremiumPatch = bytecodePatch(
     description = "Unlocks all premium features."
 ) {
     compatibleWith(COMPATIBILITY_HABITKIT)
-    extendWith("extensions/extension.mpp")
+    extendWith("extensions/extension.mpe")
 
     execute {
         // Force existing entitlements/subscriptions active (covers expired purchases)
