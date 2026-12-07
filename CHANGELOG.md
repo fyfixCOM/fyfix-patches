@@ -1,3 +1,13 @@
+## [1.31.0-dev.1](https://github.com/fyfixCOM/fyfix-patches/compare/v1.30.0...v1.31.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* **vphoneos:** fix ad freeze and code 51, support the 5.3.2 website build ([265dbd9](https://github.com/fyfixCOM/fyfix-patches/commit/265dbd9653709032e784a314d5cc691e72de468f)), closes [#1](https://github.com/fyfixCOM/fyfix-patches/issues/1)
+
+### 🐛 Bug Fixes
+
+* **vphoneos:** import resourceFile and fix Long/Int comparison in the gate scan ([1aee123](https://github.com/fyfixCOM/fyfix-patches/commit/1aee123616d63a6e06584aab76be02b6c90759c8))
+
 ## [1.30.0](https://github.com/fyfixCOM/fyfix-patches/compare/v1.29.0...v1.30.0) (2026-12-06)
 
 ### ✨ New Features
