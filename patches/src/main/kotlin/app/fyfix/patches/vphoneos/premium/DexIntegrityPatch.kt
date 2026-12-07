@@ -137,8 +137,8 @@ internal fun excludeDexRecords(bytes: ByteArray): Int {
             if (bytes[at + encoded.size].toInt() != 0) continue
             if (at + SIZE_OFFSET < 0) continue
 
-            val size = readWord(bytes, at + SIZE_OFFSET) and 0xFFFFFFFFL
-            val crc = readWord(bytes, at + CRC_OFFSET) and 0xFFFFFFFFL
+            val size = readWord(bytes, at + SIZE_OFFSET).toLong() and 0xFFFFFFFFL
+            val crc = readWord(bytes, at + CRC_OFFSET).toLong() and 0xFFFFFFFFL
             if (size < 0x400L || size > 0x1000_0000L) continue
             if (crc == 0L) continue
 
