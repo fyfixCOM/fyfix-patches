@@ -1,6 +1,7 @@
 package app.fyfix.patches.vphoneos.premium
 
 import app.morphe.patcher.patch.PatchException
+import app.morphe.patcher.patch.resourceFile
 import app.morphe.patcher.patch.resourcePatch
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -129,7 +130,7 @@ private fun app.morphe.patcher.patch.ResourcePatchContext.patchArm64(libraryPath
  * pairs that were used, so the caller can report them.
  *
  * Kept separate from [patchArm64] so it can be exercised against a real library without an
- * APK around it (see `VPhoneNativeGateTest`).
+ * APK around it (see the `tools/` evidence in the issue discussion).
  */
 internal fun patchSignatureGate(bytes: ByteArray, label: String = "library"): List<Int> {
     val hashOffset = bytes.indexOf(VENDOR_CERT_SHA1)
@@ -216,8 +217,8 @@ private fun findPinnedHashReferences(bytes: ByteArray, hashOffset: Int): List<In
         if ((adrp and 0x9F000000L) == 0x90000000L) {
             var immediate = ((adrp shr 29) and 0x3L) or (((adrp shr 5) and 0x7FFFFL) shl 2)
             if (immediate and (1L shl 20) != 0L) immediate -= 1L shl 21
-            val target = (offset and 0xFFF.inv()) + (immediate shl 12)
-            if (target == page) {
+            val target = ((offset and 0xFFF.inv()).toLong()) + (immediate shl 12)
+            if (target == page.toLong()) {
                 val reg = adrp and 0x1FL
                 val add = readWord(bytes, offset + 4)
                 val isAddImmediate = (add and 0xFFC00000L) == 0x91000000L
