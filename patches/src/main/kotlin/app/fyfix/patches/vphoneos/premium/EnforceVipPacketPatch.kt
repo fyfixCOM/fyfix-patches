@@ -75,6 +75,12 @@ internal object UserInfoOnInstanceReadyFingerprint : Fingerprint(
  * A `User` without `uid` or `token2` is deliberately left as a guest: claiming VIP without
  * the server-signed token produces a packet the kernel rejects outright, which is worse than
  * the stock guest path. The checks live in `VPhoneVipHelper` in the extension.
+ *
+ * **Not a fix for `code: 51`.** That error comes from the start-up gate in
+ * `libVPhoneGaGaLib.so` / `libuserkernel*.so` — see [nativeSignatureBypassPatch] and
+ * [dexIntegrityPatch] — and is reachable on a build where this patch is not selected at all.
+ * This patch is about the VIP state, which is why it is off by default: selecting it just to
+ * make an instance start only adds a claim the kernel cannot validate.
  */
 @Suppress("unused")
 val enforceVipPacketPatch = bytecodePatch(
@@ -82,7 +88,11 @@ val enforceVipPacketPatch = bytecodePatch(
     description = "Marks the account object the app forwards to the native engine " +
         "(login, VIP purchase, instance start, instance ready) as VIP, so the kernel-side " +
         "account gate accepts the instance while the account identity stays unchanged.",
-    default = true,
+    // Off by default: forcing the account state on the object the engine receives does not
+    // help the start-up gate (that is `code: 51`, fixed by the two resource patches) and it
+    // makes the app claim a member state the kernel cannot validate. Enable it only when the
+    // VIP features are wanted on an account that is already logged in.
+    default = false,
 ) {
     compatibleWith(COMPATIBILITY_VPHONEOS, COMPATIBILITY_VPHONEOS_TITAN)
     // Carries the runtime helper invoked below.
