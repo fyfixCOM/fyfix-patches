@@ -1,3 +1,9 @@
+## [1.31.0-dev.3](https://github.com/fyfixCOM/fyfix-patches/compare/v1.31.0-dev.2...v1.31.0-dev.3) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **vphoneos:** zero the pinned dex size as well as the CRC ([3498c88](https://github.com/fyfixCOM/fyfix-patches/commit/3498c885e0eba872b5c0c046242513d1ce5fcd37)), closes [#1](https://github.com/fyfixCOM/fyfix-patches/issues/1)
+
 ## [1.31.0-dev.2](https://github.com/fyfixCOM/fyfix-patches/compare/v1.31.0-dev.1...v1.31.0-dev.2) (2026-12-07)
 
 ### ✨ New Features

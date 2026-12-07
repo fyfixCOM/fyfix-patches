@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.31.0-dev.2** (`dev`) · **148 patches** across **53 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.31.0-dev.3** (`dev`) · **148 patches** across **53 apps** · back to [README](README.md)
 
 ---
 
@@ -550,7 +550,7 @@
 | **Unlock VPhoneOS VIP** | Reports the account as a logged-in VIP, so the client stops gating extra instances, the Android 10+ / magisk / vulkan / tablet / 64-bit-only features, the accelerated personal-centre options and the ad placements. |
 | **VPhoneOS Bypass native signature check (fixes code 51)** | Locates the certificate pin inside lib/arm64-v8a/libVPhoneGaGaLib.so and rewrites the memcmp length and the verdict that follows it, so a re-signed build no longer fails the engine start with code 51 (ENGINE_ERROR_VERIFY_FAIL). |
 | **VPhoneOS Disable Ads** | Keeps every ad placement switched off and answers the rewarded-video request of the engine start sequence immediately instead of leaving it queued, which is what froze the app on the start screen in the previous implementation. |
-| **VPhoneOS Fix dex checksum check (code 51)** | Clears the CRC-32 of every classes*.dex record in the anti-tamper table that each libuserkernel library pins. A zero CRC is the vendor's own "do not check" marker, so the engine stops rejecting an APK whose dex files were changed by the patcher. This is the remaining half of code 51 once the certificate check is bypassed. |
+| **VPhoneOS Fix dex checksum check (code 51)** | Zeros both the size and the CRC-32 of every classes*.dex record in the anti-tamper table each libuserkernel library pins, leaving the entry name intact. The patched APK is re-signed and its dex files are re-compiled, so none of those pinned numbers can still match; neutralising them removes the table as a reason for the engine to abort with code 51 (ENGINE_ERROR_VERIFY_FAIL). |
 | **VPhoneOS Force VIP user state for the engine** | Marks the account object the app forwards to the native engine (login, VIP purchase, instance start, instance ready) as VIP, so the kernel-side account gate accepts the instance while the account identity stays unchanged. |
 | **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
@@ -565,7 +565,7 @@
 | **Unlock VPhoneOS VIP** | Reports the account as a logged-in VIP, so the client stops gating extra instances, the Android 10+ / magisk / vulkan / tablet / 64-bit-only features, the accelerated personal-centre options and the ad placements. |
 | **VPhoneOS Bypass native signature check (fixes code 51)** | Locates the certificate pin inside lib/arm64-v8a/libVPhoneGaGaLib.so and rewrites the memcmp length and the verdict that follows it, so a re-signed build no longer fails the engine start with code 51 (ENGINE_ERROR_VERIFY_FAIL). |
 | **VPhoneOS Disable Ads** | Keeps every ad placement switched off and answers the rewarded-video request of the engine start sequence immediately instead of leaving it queued, which is what froze the app on the start screen in the previous implementation. |
-| **VPhoneOS Fix dex checksum check (code 51)** | Clears the CRC-32 of every classes*.dex record in the anti-tamper table that each libuserkernel library pins. A zero CRC is the vendor's own "do not check" marker, so the engine stops rejecting an APK whose dex files were changed by the patcher. This is the remaining half of code 51 once the certificate check is bypassed. |
+| **VPhoneOS Fix dex checksum check (code 51)** | Zeros both the size and the CRC-32 of every classes*.dex record in the anti-tamper table each libuserkernel library pins, leaving the entry name intact. The patched APK is re-signed and its dex files are re-compiled, so none of those pinned numbers can still match; neutralising them removes the table as a reason for the engine to abort with code 51 (ENGINE_ERROR_VERIFY_FAIL). |
 | **VPhoneOS Force VIP user state for the engine** | Marks the account object the app forwards to the native engine (login, VIP purchase, instance start, instance ready) as VIP, so the kernel-side account gate accepts the instance while the account identity stays unchanged. |
 | **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
