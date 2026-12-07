@@ -548,19 +548,23 @@
 | Patch | Details |
 |---|---|
 | **Unlock VPhoneOS VIP** | Unlocks the VIP state the app checks before loading ads, starting extra instances and enabling the accelerated personal-centre features, so the client treats the account as a VIP. |
-| **VPhoneOS Disable Ads** | Stops the app's ad helpers and the bundled Google Mobile Ads / AppLovin MAX SDKs from initializing and loading ads, so banner, interstitial, splash, rewarded and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **VPhoneOS Disable Ads** | Keeps every ad placement switched off and answers the rewarded-video request of the engine start sequence instead of leaving it queued, which is what froze the app on the start screen in the previous implementation. |
+| **VPhoneOS Bypass native signature check (fixes code 51)** | Locates the certificate pin inside lib/arm64-v8a/libVPhoneGaGaLib.so and rewrites the memcmp length and the verdict that follows it, so a re-signed build no longer fails the engine start with code 51 (ENGINE_ERROR_VERIFY_FAIL). The pin is found by scanning, so it works on both the 5.2.6 and the 5.3.2 website build. |
+| **VPhoneOS Force VIP user state for the engine** | Marks the account object the app forwards to the native engine (login, VIP purchase, instance start, instance ready) as VIP, so the kernel-side account gate accepts the instance while the account identity stays unchanged. |
 | **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---
 
 ## VPhoneOS (website version) (com.vphoneos.titan)
 
-**Supported versions:** `5.2.6`
+**Supported versions:** `5.2.6`, `5.3.2`
 
 | Patch | Details |
 |---|---|
 | **Unlock VPhoneOS VIP** | Unlocks the VIP state the app checks before loading ads, starting extra instances and enabling the accelerated personal-centre features, so the client treats the account as a VIP. |
-| **VPhoneOS Disable Ads** | Stops the app's ad helpers and the bundled Google Mobile Ads / AppLovin MAX SDKs from initializing and loading ads, so banner, interstitial, splash, rewarded and native ads stay dormant. Networks not bundled in the app are skipped safely. |
+| **VPhoneOS Disable Ads** | Keeps every ad placement switched off and answers the rewarded-video request of the engine start sequence instead of leaving it queued, which is what froze the app on the start screen in the previous implementation. |
+| **VPhoneOS Bypass native signature check (fixes code 51)** | Locates the certificate pin inside lib/arm64-v8a/libVPhoneGaGaLib.so and rewrites the memcmp length and the verdict that follows it, so a re-signed build no longer fails the engine start with code 51 (ENGINE_ERROR_VERIFY_FAIL). The pin is found by scanning, so it works on both the 5.2.6 and the 5.3.2 website build. |
+| **VPhoneOS Force VIP user state for the engine** | Marks the account object the app forwards to the native engine (login, VIP purchase, instance start, instance ready) as VIP, so the kernel-side account gate accepts the instance while the account identity stays unchanged. |
 | **VPhoneOS Reduce Tracking (manifest opt-outs)** | Adds the Firebase Analytics / Crashlytics collection opt-outs and disables the analytics receiver, the Data Transport upload scheduler and the Google Mobile Ads init provider declared in the manifest. Activities and services are left untouched, so this patch cannot crash the app. |
 
 ---

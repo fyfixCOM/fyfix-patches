@@ -31,6 +31,19 @@ object Constants {
      * is a plain APK that bundles the guest ROMs under `assets/`, while the Play
      * build fetches them through Play Asset Delivery — which is why the Play build
      * fails with `AssetPackErrorCode.INTERNAL_ERROR` (-100) on a patched install.
+     *
+     * Both website builds that are floating around share the exact same signing
+     * certificate (sha256 `62bb9376…563a`, CN "Shenzhen Zhiduo Interactive
+     * Technology Co. Ltd"), so the SHA-1 the native engine pins in
+     * `libVPhoneGaGaLib.so` is identical for both of them:
+     *
+     *   - `…_arm64_5.2.6.apk` — versionName 5.2.6 / versionCode 6956
+     *   - `…_arm64_5.3.2.apk` — versionName 5.3.2 / versionCode 7187 (the same
+     *     version code as the Play build, but a bundled-ROM APK)
+     *
+     * The patch code below matches methods by signature instead of by version, so
+     * both builds (and future ones) are covered; the targets are only used by the
+     * manager to show "supported version".
      */
     val COMPATIBILITY_VPHONEOS_TITAN = Compatibility(
         name = "VPhoneOS (website version)",
@@ -45,6 +58,12 @@ object Constants {
             // (versionName 5.2.6 / versionCode 6956, minSdk 23, targetSdk 36,
             // v2-signed only, ROMs bundled in assets/).
             AppTarget(version = "5.2.6", versionCode = 6956, minSdk = 23),
+            // The newer website build (arm64, 2026-12-03): same certificate, same code
+            // namespace, but the native library is rebuilt - the signature gate sits at
+            // 0x749284/0x74ab84 there instead of 0x72de60/0x72febc. The native patch
+            // locates it by scanning, so both builds are covered by the same patch.
+            // See https://github.com/fyfixCOM/fyfix-patches/issues/1#issuecomment-7464951379
+            AppTarget(version = "5.3.2", versionCode = 7187, minSdk = 23),
             // Any other version: patch away at your own risk.
             AppTarget(
                 version = null,
