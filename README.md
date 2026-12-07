@@ -33,7 +33,7 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.31.0-dev.1](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.31.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**146 patches** across **53 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.31.0-dev.2](https://github.com/fyfixCOM/fyfix-patches/releases/tag/v1.31.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**148 patches** across **53 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -83,8 +83,8 @@ You need the original APK of the app (e.g. from APKMirror) — Morphe walks you 
 | 44 | [**Trainline**](PATCHES.md#trainline-comthetrainline) | 1 | `443.0.0.186294`, `441.0.0.185329` | [`com.thetrainline`](https://play.google.com/store/apps/details?id=com.thetrainline) |
 | 45 | [**Truecaller**](PATCHES.md#truecaller-comtruecaller) | 10 | `26.10.6` | [`com.truecaller`](https://play.google.com/store/apps/details?id=com.truecaller) |
 | 46 | [**TuneIn Radio**](PATCHES.md#tunein-radio-tuneinplayer) | 3 | `43.0` | [`tunein.player`](https://play.google.com/store/apps/details?id=tunein.player) |
-| 47 | [**VPhoneOS**](PATCHES.md#vphoneos-comyoyosnakerush) | 5 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
-| 48 | [**VPhoneOS (website version)**](PATCHES.md#vphoneos-website-version-comvphoneostitan) | 5 | `5.2.6`, `5.3.2` | [`com.vphoneos.titan`](https://play.google.com/store/apps/details?id=com.vphoneos.titan) |
+| 47 | [**VPhoneOS**](PATCHES.md#vphoneos-comyoyosnakerush) | 6 | `5.3.2` | [`com.yoyo.snake.rush`](https://play.google.com/store/apps/details?id=com.yoyo.snake.rush) |
+| 48 | [**VPhoneOS (website version)**](PATCHES.md#vphoneos-website-version-comvphoneostitan) | 6 | `5.2.6`, `5.3.2` | [`com.vphoneos.titan`](https://play.google.com/store/apps/details?id=com.vphoneos.titan) |
 | 49 | [**VPNify**](PATCHES.md#vpnify-comvpnfreehotspotsecurevpnify) | 2 | `2.3.0` | [`com.vpn.free.hotspot.secure.vpnify`](https://play.google.com/store/apps/details?id=com.vpn.free.hotspot.secure.vpnify) |
 | 50 | [**Wattpad**](PATCHES.md#wattpad-wpwattpad) | 3 | `11.43.4`, `11.44.0` | [`wp.wattpad`](https://play.google.com/store/apps/details?id=wp.wattpad) |
 | 51 | [**X-plore File Manager**](PATCHES.md#x-plore-file-manager-comlonelycatgamesxplore) | 3 | `4.54.00` | [`com.lonelycatgames.Xplore`](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) |

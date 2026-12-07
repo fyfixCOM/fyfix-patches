@@ -1,3 +1,15 @@
+## [1.31.0-dev.2](https://github.com/fyfixCOM/fyfix-patches/compare/v1.31.0-dev.1...v1.31.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* **vphoneos:** clear the pinned dex CRCs so code 51 stops ([78f51ab](https://github.com/fyfixCOM/fyfix-patches/commit/78f51ab7b103d705686ebb1b6fe3b8cc622f0e62))
+
+### 🐛 Bug Fixes
+
+* load the extension by its real artifact name ([4f00f49](https://github.com/fyfixCOM/fyfix-patches/commit/4f00f49681ffeb80d889851fc7321e47a138fd9e))
+* **vphoneos:** drop a glob from the KDoc, Kotlin nests block comments ([7bc8ea6](https://github.com/fyfixCOM/fyfix-patches/commit/7bc8ea685a22929cc2aa72c68acb224874035e46))
+* **vphoneos:** use Long for the size/CRC words ([ffdc63e](https://github.com/fyfixCOM/fyfix-patches/commit/ffdc63ef6b1d60048f99a9b3efb824aa1414e67f))
+
 ## [1.31.0-dev.1](https://github.com/fyfixCOM/fyfix-patches/compare/v1.30.0...v1.31.0-dev.1) (2026-12-07)
 
 ### ✨ New Features
